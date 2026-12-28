@@ -1,0 +1,10 @@
+# Only the Votran files below go to GitHub. Everything else in this folder stays on this computer.
+/*
+!/.gitignore
+!/index.html
+!/robots.txt
+!/sitemap.xml
+!/google6297a380379189a3.html
+!/design.md
+!/assets/
+!/data/

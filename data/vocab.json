@@ -1,0 +1,4927 @@
+{
+  "sources": {
+    "cb": "Core: the main word list",
+    "reported": "High-voltage: words reported from past SAT sittings",
+    "prep": "Core: from a prep site's March 2025 list that does not say where its words came from"
+  },
+  "fields": "meaning = clean short meaning written for Votran. sentence = original SAT-style context sentence. listSaid = the original list's meaning, kept only where it was wrong or misleading and was corrected.",
+  "words": [
+    {
+      "word": "abate",
+      "pos": "verb",
+      "meaning": "to become less strong or intense",
+      "sentence": "The researchers waited for the flooding to abate before returning to collect soil samples.",
+      "sources": [
+        "reported"
+      ]
+    },
+    {
+      "word": "abatement",
+      "pos": "noun",
+      "meaning": "a reduction in amount or intensity",
+      "sentence": "The city's noise abatement plan limited construction to daytime hours.",
+      "sources": [
+        "reported"
+      ]
+    },
+    {
+      "word": "abound",
+      "pos": "verb",
+      "meaning": "to exist in large numbers",
+      "sentence": "Wild orchids abound in the valley, where almost no one goes to pick them.",
+      "sources": [
+        "reported"
+      ]
+    },
+    {
+      "word": "abridge",
+      "pos": "verb",
+      "meaning": "to shorten a text",
+      "sentence": "The editor abridged the thousand-page diary so that students could read it in a week.",
+      "sources": [
+        "reported"
+      ],
+      "forms": [
+        "abridged"
+      ]
+    },
+    {
+      "word": "abrupt",
+      "pos": "adjective",
+      "meaning": "sudden and unexpected",
+      "sentence": "The fossil record shows an abrupt drop in species diversity at the end of the period.",
+      "sources": [
+        "cb"
+      ]
+    },
+    {
+      "word": "abstruse",
+      "pos": "adjective",
+      "meaning": "very hard to understand",
+      "sentence": "The physicist turned an abstruse theory into a story that children could follow.",
+      "sources": [
+        "reported"
+      ]
+    },
+    {
+      "word": "abundant",
+      "pos": "adjective",
+      "meaning": "existing in large amounts; plentiful",
+      "sentence": "Because insects were abundant near the river, the birds rarely flew far to feed.",
+      "sources": [
+        "reported"
+      ]
+    },
+    {
+      "word": "abut",
+      "pos": "verb",
+      "meaning": "to touch along one edge",
+      "sentence": "The library abuts the old city wall, so its back rooms have no windows.",
+      "sources": [
+        "reported"
+      ],
+      "forms": [
+        "abuts"
+      ]
+    },
+    {
+      "word": "accentuate",
+      "pos": "verb",
+      "meaning": "to make more noticeable",
+      "sentence": "The low evening light accentuated every crack in the statue's face.",
+      "sources": [
+        "reported"
+      ],
+      "forms": [
+        "accentuated"
+      ]
+    },
+    {
+      "word": "acquiesce",
+      "pos": "verb",
+      "meaning": "to accept without protest",
+      "sentence": "Tired of arguing, the council acquiesced and let the road be built.",
+      "sources": [
+        "reported"
+      ],
+      "forms": [
+        "acquiesced"
+      ]
+    },
+    {
+      "word": "activate",
+      "pos": "verb",
+      "meaning": "to make something start working",
+      "sentence": "Sunlight can activate the seeds, prompting them to sprout within days.",
+      "sources": [
+        "reported"
+      ]
+    },
+    {
+      "word": "acumen",
+      "pos": "noun",
+      "meaning": "the ability to judge well and quickly",
+      "sentence": "Her business acumen turned a single fruit stand into forty shops.",
+      "sources": [
+        "reported"
+      ]
+    },
+    {
+      "word": "adhere",
+      "pos": "verb",
+      "meaning": "to follow closely or stick to",
+      "sentence": "The poet chose not to adhere to traditional rhyme schemes, writing in free verse instead.",
+      "sources": [
+        "cb",
+        "reported"
+      ]
+    },
+    {
+      "word": "adorn",
+      "pos": "verb",
+      "meaning": "to decorate",
+      "sentence": "Carved vines adorn the doorway of the temple, a detail visitors often overlook.",
+      "sources": [
+        "cb"
+      ]
+    },
+    {
+      "word": "affinity",
+      "pos": "noun",
+      "meaning": "a natural liking or attraction",
+      "sentence": "Early in her career, the chemist showed an affinity for problems other researchers found tedious.",
+      "sources": [
+        "cb",
+        "reported"
+      ]
+    },
+    {
+      "word": "affront",
+      "pos": "noun",
+      "meaning": "an open insult",
+      "sentence": "The villagers saw the locked gate as an affront to their right to use the path.",
+      "sources": [
+        "reported"
+      ]
+    },
+    {
+      "word": "agency",
+      "pos": "noun",
+      "meaning": "the power to act and choose for oneself",
+      "sentence": "The novel gives its heroine real agency: she shapes events instead of enduring them.",
+      "sources": [
+        "reported"
+      ]
+    },
+    {
+      "word": "aggravate",
+      "pos": "verb",
+      "meaning": "to make worse, or to annoy",
+      "sentence": "Heavy rainfall can aggravate erosion on hillsides that have been cleared of trees.",
+      "sources": [
+        "cb"
+      ],
+      "listSaid": "Irritate"
+    },
+    {
+      "word": "aggregate",
+      "pos": "verb / noun",
+      "meaning": "to combine into a whole; the total",
+      "sentence": "By aggregating data from forty small studies, the team found an effect none of them could detect alone.",
+      "sources": [
+        "reported"
+      ]
+    },
+    {
+      "word": "alleviate",
+      "pos": "verb",
+      "meaning": "to make less painful or severe",
+      "sentence": "A second bridge would alleviate the traffic that clogs the center each morning.",
+      "sources": [
+        "reported"
+      ]
+    },
+    {
+      "word": "amalgam",
+      "pos": "noun",
+      "meaning": "a mixture of different things",
+      "sentence": "The city's cuisine is an amalgam of Portuguese, West African and Indigenous traditions.",
+      "sources": [
+        "reported"
+      ]
+    },
+    {
+      "word": "amass",
+      "pos": "verb",
+      "meaning": "to gather a large amount over time",
+      "sentence": "Over forty years, the botanist amassed a collection of nine thousand pressed flowers.",
+      "sources": [
+        "reported"
+      ],
+      "forms": [
+        "amassed"
+      ]
+    },
+    {
+      "word": "ambiguous",
+      "pos": "adjective",
+      "meaning": "open to more than one meaning; unclear",
+      "sentence": "Because the treaty's wording was ambiguous, both nations claimed the river as their border.",
+      "sources": [
+        "cb",
+        "reported"
+      ]
+    },
+    {
+      "word": "ambivalent",
+      "pos": "adjective",
+      "meaning": "having mixed feelings",
+      "forms": [
+        "ambivalence"
+      ],
+      "sentence": "Critics were ambivalent about the novel, praising its style while questioning its slow plot.",
+      "sources": [
+        "cb",
+        "reported"
+      ]
+    },
+    {
+      "word": "ameliorate",
+      "pos": "verb",
+      "meaning": "to make a bad situation better",
+      "sentence": "Planting trees along the streets helped ameliorate the heat that built up in the city each summer.",
+      "sources": [
+        "cb",
+        "reported"
+      ]
+    },
+    {
+      "word": "amenable",
+      "pos": "adjective",
+      "meaning": "willing to agree or cooperate",
+      "sentence": "The council was amenable to the proposal once the cost was cut in half.",
+      "sources": [
+        "reported"
+      ]
+    },
+    {
+      "word": "amend",
+      "pos": "verb",
+      "meaning": "to change or add to a text or law",
+      "sentence": "Voters amended the town charter to allow women to hold office.",
+      "sources": [
+        "reported"
+      ],
+      "forms": [
+        "amended"
+      ]
+    },
+    {
+      "word": "amorphous",
+      "pos": "adjective",
+      "meaning": "without a clear shape or form",
+      "sentence": "At first the plan was amorphous, little more than a few notes on a napkin.",
+      "sources": [
+        "prep",
+        "reported"
+      ]
+    },
+    {
+      "word": "ample",
+      "pos": "adjective",
+      "meaning": "more than enough",
+      "sentence": "The study gives ample evidence that the songbirds adjust their calls to city noise.",
+      "sources": [
+        "reported"
+      ]
+    },
+    {
+      "word": "anachronistic",
+      "pos": "adjective",
+      "meaning": "out of its proper time period",
+      "sentence": "Historians noted that the diary mentions a coin that would have been anachronistic in 1650.",
+      "sources": [
+        "reported"
+      ]
+    },
+    {
+      "word": "analogous",
+      "pos": "adjective",
+      "meaning": "alike in a way that allows comparison",
+      "sentence": "A bird's wing is analogous to a fish's fin: both push against what surrounds them.",
+      "sources": [
+        "reported"
+      ]
+    },
+    {
+      "word": "animosity",
+      "pos": "noun",
+      "meaning": "strong hostility or dislike",
+      "forms": [
+        "animosities"
+      ],
+      "sentence": "Old animosities between the two families delayed the land agreement for decades.",
+      "sources": [
+        "cb"
+      ]
+    },
+    {
+      "word": "annihilate",
+      "pos": "verb",
+      "meaning": "to destroy completely",
+      "sentence": "The invasive beetle nearly annihilated the region's ash trees within a decade.",
+      "sources": [
+        "reported"
+      ]
+    },
+    {
+      "word": "anomalous",
+      "pos": "adjective",
+      "meaning": "different from what is expected",
+      "sentence": "One anomalous reading, far above the rest, made the team recheck the thermometer.",
+      "sources": [
+        "reported"
+      ]
+    },
+    {
+      "word": "antagonistic",
+      "pos": "adjective",
+      "meaning": "actively hostile or opposed",
+      "sentence": "The two hormones have antagonistic effects: one raises blood sugar while the other lowers it.",
+      "sources": [
+        "cb"
+      ],
+      "listSaid": "Unfriendly"
+    },
+    {
+      "word": "antecedent",
+      "pos": "noun / adjective",
+      "meaning": "something that came before; earlier",
+      "sentence": "The scholar traced the folk tale to an antecedent story recorded three centuries earlier.",
+      "sources": [
+        "cb"
+      ]
+    },
+    {
+      "word": "anthropogenic",
+      "pos": "adjective",
+      "meaning": "caused by humans",
+      "sentence": "Soot in the ice points to anthropogenic pollution rather than to volcanoes.",
+      "sources": [
+        "reported"
+      ]
+    },
+    {
+      "word": "apprehend",
+      "pos": "verb",
+      "meaning": "to grasp with the mind",
+      "sentence": "Readers rarely apprehend the poem's full meaning the first time through.",
+      "sources": [
+        "reported"
+      ]
+    },
+    {
+      "word": "arcane",
+      "pos": "adjective",
+      "meaning": "understood by only a few people",
+      "sentence": "The rules of medieval guilds can seem arcane to modern readers, yet they shaped trade for centuries.",
+      "sources": [
+        "cb"
+      ]
+    },
+    {
+      "word": "archetype",
+      "pos": "noun",
+      "meaning": "a typical example or original model",
+      "sentence": "The wandering knight became the archetype for later adventure heroes.",
+      "sources": [
+        "reported"
+      ]
+    },
+    {
+      "word": "ascribe",
+      "pos": "verb",
+      "meaning": "to say something is caused or made by",
+      "sentence": "Scholars once ascribed the unsigned painting to a much older master.",
+      "sources": [
+        "reported"
+      ],
+      "forms": [
+        "ascribed"
+      ]
+    },
+    {
+      "word": "assuage",
+      "pos": "verb",
+      "meaning": "to make a bad feeling less strong",
+      "sentence": "The engineer's calm answers assuaged the passengers' fears.",
+      "sources": [
+        "reported"
+      ],
+      "forms": [
+        "assuaged"
+      ]
+    },
+    {
+      "word": "attenuated",
+      "pos": "adjective",
+      "meaning": "weakened or thinned",
+      "sentence": "By the time the signal reached the village, it was too attenuated to carry a voice.",
+      "sources": [
+        "reported"
+      ]
+    },
+    {
+      "word": "attest",
+      "pos": "verb",
+      "meaning": "to show or say that something is true",
+      "sentence": "Deep ruts in the stone attest to centuries of passing carts.",
+      "sources": [
+        "reported"
+      ]
+    },
+    {
+      "word": "attrition",
+      "pos": "noun",
+      "meaning": "a gradual loss of people or strength",
+      "sentence": "Through steady attrition, the orchestra shrank from ninety players to sixty.",
+      "sources": [
+        "reported"
+      ]
+    },
+    {
+      "word": "atypical",
+      "pos": "adjective",
+      "meaning": "not typical; unusual",
+      "sentence": "The warm winter was atypical for the region, and the birds migrated weeks late.",
+      "sources": [
+        "cb"
+      ]
+    },
+    {
+      "word": "augment",
+      "pos": "verb",
+      "meaning": "to increase by adding to",
+      "sentence": "The baker augmented her income by teaching weekend classes.",
+      "sources": [
+        "prep",
+        "reported"
+      ],
+      "forms": [
+        "augmented"
+      ]
+    },
+    {
+      "word": "austere",
+      "pos": "adjective",
+      "meaning": "plain and strict, without comforts",
+      "sentence": "The monks slept in austere rooms with bare walls and a single wooden bench.",
+      "sources": [
+        "prep"
+      ]
+    },
+    {
+      "word": "autonomous",
+      "pos": "adjective",
+      "meaning": "self-governing; acting independently",
+      "sentence": "The island is autonomous: it sets its own taxes and runs its own schools.",
+      "sources": [
+        "reported"
+      ]
+    },
+    {
+      "word": "auxiliary",
+      "pos": "adjective",
+      "meaning": "giving extra help or support",
+      "sentence": "An auxiliary generator kept the lab's freezers running during the outage.",
+      "sources": [
+        "reported"
+      ]
+    },
+    {
+      "word": "begrudge",
+      "pos": "verb",
+      "meaning": "to resent someone for having something",
+      "sentence": "No one begrudged the young violinist her prize, for she had practiced for years.",
+      "sources": [
+        "reported"
+      ],
+      "forms": [
+        "begrudged"
+      ]
+    },
+    {
+      "word": "belie",
+      "pos": "verb",
+      "meaning": "to give a false impression of; to hide",
+      "sentence": "The plant's delicate petals belie its ability to survive months of drought.",
+      "sources": [
+        "reported"
+      ]
+    },
+    {
+      "word": "berth",
+      "pos": "noun",
+      "meaning": "a place to sleep or dock on a ship",
+      "sentence": "The sailor climbed into his narrow berth and slept until the bell rang.",
+      "sources": [
+        "reported"
+      ]
+    },
+    {
+      "word": "buttress",
+      "pos": "verb",
+      "meaning": "to strengthen or support",
+      "sentence": "New fossil finds buttress the claim that the species lived in coastal forests.",
+      "sources": [
+        "cb"
+      ]
+    },
+    {
+      "word": "byzantine",
+      "pos": "adjective",
+      "meaning": "overly complicated, as rules or systems",
+      "sentence": "Getting a permit meant facing a byzantine process of forms, stamps, and offices.",
+      "sources": [
+        "reported"
+      ]
+    },
+    {
+      "word": "calculating",
+      "pos": "adjective",
+      "meaning": "coldly scheming for one's own advantage",
+      "sentence": "Biographers describe the senator as calculating, timing each public statement for maximum effect.",
+      "sources": [
+        "reported"
+      ]
+    },
+    {
+      "word": "capacious",
+      "pos": "adjective",
+      "meaning": "having a lot of space inside",
+      "sentence": "Her capacious bag held two books, a lunch, and a folded raincoat.",
+      "sources": [
+        "reported"
+      ]
+    },
+    {
+      "word": "capricious",
+      "pos": "adjective",
+      "meaning": "changing suddenly and without reason",
+      "sentence": "The capricious wind blew north at noon and south an hour later.",
+      "sources": [
+        "reported"
+      ]
+    },
+    {
+      "word": "caricature",
+      "pos": "noun / verb",
+      "meaning": "an exaggerated portrayal; to exaggerate",
+      "sentence": "The essay argues that early films caricatured rural life rather than depicting it honestly.",
+      "sources": [
+        "reported"
+      ]
+    },
+    {
+      "word": "caveat",
+      "pos": "noun",
+      "meaning": "a warning or limit on what is said",
+      "sentence": "The doctor praised the drug with one caveat: it had been tested only on adults.",
+      "sources": [
+        "reported"
+      ]
+    },
+    {
+      "word": "characteristic",
+      "pos": "adjective",
+      "meaning": "typical of a particular person or thing",
+      "sentence": "The painting's bold, flat colors are characteristic of the artist's later work.",
+      "sources": [
+        "reported"
+      ]
+    },
+    {
+      "word": "circumspection",
+      "pos": "noun",
+      "meaning": "careful thought before acting",
+      "sentence": "With great circumspection, the diplomat weighed each word before replying.",
+      "sources": [
+        "reported"
+      ]
+    },
+    {
+      "word": "circumvent",
+      "pos": "verb",
+      "meaning": "to find a way around",
+      "forms": [
+        "circumvents"
+      ],
+      "sentence": "To circumvent the lack of satellite data, the team interviewed fishers about past ice conditions.",
+      "sources": [
+        "cb"
+      ],
+      "listSaid": "Solving an obstacle → Dodge, avoid"
+    },
+    {
+      "word": "clandestine",
+      "pos": "adjective",
+      "meaning": "secret and hidden",
+      "sentence": "Letters reveal that the printers ran a clandestine press in the cellar during the occupation.",
+      "sources": [
+        "reported"
+      ]
+    },
+    {
+      "word": "cling",
+      "pos": "verb",
+      "meaning": "to hold on tightly",
+      "forms": [
+        "clinging"
+      ],
+      "sentence": "Some mosses survive by clinging to bare rock where no other plants can grow.",
+      "sources": [
+        "cb"
+      ]
+    },
+    {
+      "word": "coalesce",
+      "pos": "verb",
+      "meaning": "to come together into one whole",
+      "sentence": "Tiny droplets coalesce until they are heavy enough to fall as rain.",
+      "sources": [
+        "prep"
+      ]
+    },
+    {
+      "word": "commensurate",
+      "pos": "adjective",
+      "meaning": "equal or fitting in size or degree",
+      "sentence": "The new manager asked for pay commensurate with her added duties.",
+      "sources": [
+        "reported"
+      ]
+    },
+    {
+      "word": "commonplace",
+      "pos": "adjective",
+      "meaning": "ordinary; not unusual",
+      "sentence": "Electric streetlights, once a marvel, became commonplace within a generation.",
+      "sources": [
+        "cb"
+      ]
+    },
+    {
+      "word": "complacent",
+      "pos": "adjective",
+      "meaning": "too satisfied to see a danger",
+      "sentence": "After ten easy wins, the team grew complacent and stopped training hard.",
+      "sources": [
+        "reported"
+      ]
+    },
+    {
+      "word": "complaisance",
+      "pos": "noun",
+      "meaning": "willingness to please others",
+      "sentence": "His complaisance made him a popular host, for he agreed to every guest's request.",
+      "sources": [
+        "reported"
+      ]
+    },
+    {
+      "word": "complement",
+      "pos": "verb",
+      "meaning": "to go well with; to bring out the best in",
+      "sentence": "The tart sauce complements the sweetness of the roasted carrots.",
+      "sources": [
+        "reported"
+      ],
+      "forms": [
+        "complements"
+      ]
+    },
+    {
+      "word": "compliance",
+      "pos": "noun",
+      "meaning": "the act of following a rule or request",
+      "sentence": "Inspectors checked the factories for compliance with the new safety standards.",
+      "sources": [
+        "cb",
+        "reported"
+      ]
+    },
+    {
+      "word": "conceal",
+      "pos": "verb",
+      "meaning": "to hide",
+      "sentence": "The octopus can change its skin texture to conceal itself against coral.",
+      "sources": [
+        "cb"
+      ]
+    },
+    {
+      "word": "concede",
+      "pos": "verb",
+      "meaning": "to admit something is true, often reluctantly",
+      "sentence": "The author concedes that the sample was small but argues the pattern is still worth noting.",
+      "sources": [
+        "cb",
+        "reported"
+      ]
+    },
+    {
+      "word": "concur",
+      "pos": "verb",
+      "meaning": "to agree",
+      "sentence": "Two other experts concurred that the letter was genuine.",
+      "sources": [
+        "reported"
+      ],
+      "forms": [
+        "concurred"
+      ]
+    },
+    {
+      "word": "concurrent",
+      "pos": "adjective",
+      "meaning": "happening at the same time",
+      "sentence": "Because the two lectures were concurrent, students had to choose one.",
+      "sources": [
+        "reported"
+      ]
+    },
+    {
+      "word": "condensed",
+      "pos": "adjective",
+      "meaning": "made shorter or more concentrated",
+      "sentence": "The museum displays a condensed version of the artist's notebooks, chosen from hundreds of pages.",
+      "sources": [
+        "reported"
+      ]
+    },
+    {
+      "word": "conflate",
+      "pos": "verb",
+      "meaning": "to wrongly treat two things as one",
+      "sentence": "Popular accounts often conflate the two explorers, who never even met.",
+      "sources": [
+        "reported"
+      ]
+    },
+    {
+      "word": "conform",
+      "pos": "verb",
+      "meaning": "to follow accepted rules or standards",
+      "sentence": "The architect refused to conform to the city's taste for brick, building in glass and steel instead.",
+      "sources": [
+        "cb"
+      ],
+      "listSaid": "Obey something"
+    },
+    {
+      "word": "conjecture",
+      "pos": "noun",
+      "meaning": "a guess made without full proof",
+      "sentence": "With no written records, any claim about the temple's purpose is conjecture.",
+      "sources": [
+        "reported"
+      ]
+    },
+    {
+      "word": "conspicuous",
+      "pos": "adjective",
+      "meaning": "easy to notice; standing out",
+      "sentence": "The male bird's bright plumage makes it conspicuous to predators as well as to mates.",
+      "sources": [
+        "cb",
+        "reported"
+      ]
+    },
+    {
+      "word": "contentious",
+      "pos": "adjective",
+      "meaning": "likely to cause disagreement",
+      "sentence": "The dating of the cave paintings remains contentious among archaeologists.",
+      "sources": [
+        "cb",
+        "reported"
+      ]
+    },
+    {
+      "word": "contest",
+      "pos": "verb",
+      "meaning": "to challenge or argue against",
+      "sentence": "Several historians contest the claim that the treaty was doomed from the start.",
+      "sources": [
+        "reported"
+      ]
+    },
+    {
+      "word": "contingency",
+      "pos": "noun",
+      "meaning": "a possible event to plan for",
+      "sentence": "The crew packed extra rope and food for every contingency.",
+      "sources": [
+        "reported"
+      ]
+    },
+    {
+      "word": "contingent",
+      "pos": "adjective",
+      "meaning": "dependent on something else",
+      "sentence": "Funding for the second phase is contingent on the success of the pilot study.",
+      "sources": [
+        "cb",
+        "reported"
+      ]
+    },
+    {
+      "word": "contradiction",
+      "pos": "noun",
+      "meaning": "a conflict between ideas or facts",
+      "sentence": "The witness's two accounts contain a clear contradiction about the time of the fire.",
+      "sources": [
+        "cb"
+      ]
+    },
+    {
+      "word": "contrived",
+      "pos": "adjective",
+      "meaning": "artificial; obviously forced or planned",
+      "sentence": "Reviewers found the novel's ending contrived, as every conflict was resolved by coincidence.",
+      "sources": [
+        "cb",
+        "reported"
+      ]
+    },
+    {
+      "word": "convene",
+      "pos": "verb",
+      "meaning": "to come or call together for a meeting",
+      "sentence": "The committee will convene next spring to review the excavation results.",
+      "sources": [
+        "reported"
+      ]
+    },
+    {
+      "word": "conventional",
+      "pos": "adjective",
+      "meaning": "following what is usual or accepted",
+      "sentence": "Unlike conventional concrete, the new mix hardens underwater.",
+      "sources": [
+        "prep",
+        "reported"
+      ]
+    },
+    {
+      "word": "convoluted",
+      "pos": "adjective",
+      "meaning": "extremely complicated and hard to follow",
+      "sentence": "The original instructions were so convoluted that the volunteers rewrote them as a checklist.",
+      "sources": [
+        "reported"
+      ]
+    },
+    {
+      "word": "copious",
+      "pos": "adjective",
+      "meaning": "large in amount; plentiful",
+      "sentence": "The detective's copious notes filled eleven notebooks.",
+      "sources": [
+        "prep",
+        "reported"
+      ]
+    },
+    {
+      "word": "cordially",
+      "pos": "adverb",
+      "meaning": "in a warm, friendly way",
+      "sentence": "Though they disagreed sharply in print, the two scientists greeted each other cordially at conferences.",
+      "sources": [
+        "cb"
+      ]
+    },
+    {
+      "word": "corollary",
+      "pos": "noun",
+      "meaning": "a natural result of something else",
+      "sentence": "Longer lives have a corollary: more years for which people must save.",
+      "sources": [
+        "reported"
+      ]
+    },
+    {
+      "word": "correspondence",
+      "pos": "noun",
+      "meaning": "a close match between things",
+      "sentence": "The map shows a striking correspondence between the two coastlines.",
+      "sources": [
+        "reported"
+      ]
+    },
+    {
+      "word": "corroboration",
+      "pos": "noun",
+      "meaning": "evidence that confirms something",
+      "sentence": "Without corroboration from a second source, the editor would not publish the claim.",
+      "sources": [
+        "cb"
+      ]
+    },
+    {
+      "word": "counteract",
+      "pos": "verb",
+      "meaning": "to reduce an effect by working against it",
+      "sentence": "Lime was spread on the field to counteract the acid in the soil.",
+      "sources": [
+        "reported"
+      ]
+    },
+    {
+      "word": "counterfactual",
+      "pos": "adjective",
+      "meaning": "about something that did not happen",
+      "sentence": "The economist built a counterfactual model of how trade would look if the canal had never opened.",
+      "sources": [
+        "reported"
+      ]
+    },
+    {
+      "word": "counterintuitive",
+      "pos": "adjective",
+      "meaning": "opposite to what common sense suggests",
+      "sentence": "It seems counterintuitive, but adding a road can make traffic slower.",
+      "sources": [
+        "reported"
+      ]
+    },
+    {
+      "word": "credible",
+      "pos": "adjective",
+      "meaning": "believable; trustworthy",
+      "sentence": "The hypothesis became more credible once a second lab reproduced the results.",
+      "sources": [
+        "reported"
+      ]
+    },
+    {
+      "word": "cryptic",
+      "pos": "adjective",
+      "meaning": "mysterious and hard to understand",
+      "sentence": "The composer left cryptic notes in the margins that scholars still debate.",
+      "sources": [
+        "reported"
+      ]
+    },
+    {
+      "word": "cull",
+      "pos": "verb",
+      "meaning": "to select from a large group",
+      "sentence": "The editor culled forty letters from the thousands in the archive.",
+      "sources": [
+        "reported"
+      ],
+      "forms": [
+        "culled"
+      ]
+    },
+    {
+      "word": "culpability",
+      "pos": "noun",
+      "meaning": "blame for doing something wrong",
+      "sentence": "The report placed culpability on the builders, who had ignored the cracks.",
+      "sources": [
+        "reported"
+      ]
+    },
+    {
+      "word": "cursory",
+      "pos": "adjective",
+      "meaning": "quick and not thorough",
+      "sentence": "A cursory glance at the painting misses the tiny figure in the doorway.",
+      "sources": [
+        "reported"
+      ]
+    },
+    {
+      "word": "curtail",
+      "pos": "verb",
+      "meaning": "to cut short or reduce",
+      "forms": [
+        "curtailed"
+      ],
+      "sentence": "The drought curtailed the growing season, and farmers harvested a month early.",
+      "sources": [
+        "cb",
+        "reported"
+      ]
+    },
+    {
+      "word": "customary",
+      "pos": "adjective",
+      "meaning": "usual, by habit or tradition",
+      "sentence": "It is customary in the village to bring bread to a new neighbor.",
+      "sources": [
+        "reported"
+      ]
+    },
+    {
+      "word": "dearth",
+      "pos": "noun",
+      "meaning": "a lack or shortage",
+      "sentence": "A dearth of written records makes the city's early history difficult to reconstruct.",
+      "sources": [
+        "reported"
+      ]
+    },
+    {
+      "word": "debunk",
+      "pos": "verb",
+      "meaning": "to show that a belief is false",
+      "sentence": "Careful measurements debunked the myth that the tower was sinking.",
+      "sources": [
+        "reported"
+      ],
+      "forms": [
+        "debunked"
+      ]
+    },
+    {
+      "word": "deceptive",
+      "pos": "adjective",
+      "meaning": "giving a false impression; misleading",
+      "sentence": "The lake's calm surface is deceptive, since strong currents run beneath it.",
+      "sources": [
+        "cb"
+      ],
+      "listSaid": "Illusion"
+    },
+    {
+      "word": "decisive",
+      "pos": "adjective",
+      "meaning": "settling a matter; clearly deciding it",
+      "sentence": "The decisive vote came from a member who had been silent all evening.",
+      "sources": [
+        "reported"
+      ]
+    },
+    {
+      "word": "decoupled",
+      "pos": "adjective / verb",
+      "meaning": "separated; no longer linked",
+      "sentence": "In recent decades, the country's economic growth has become decoupled from its energy use.",
+      "sources": [
+        "cb"
+      ]
+    },
+    {
+      "word": "deference",
+      "pos": "noun",
+      "meaning": "polite respect for another's judgment",
+      "sentence": "In deference to the elders, the young singers waited to be invited to begin.",
+      "sources": [
+        "reported"
+      ]
+    },
+    {
+      "word": "definitive",
+      "pos": "adjective",
+      "meaning": "final and most complete",
+      "sentence": "Her nine-hundred-page study remains the definitive account of the strike.",
+      "sources": [
+        "reported"
+      ]
+    },
+    {
+      "word": "defunct",
+      "pos": "adjective",
+      "meaning": "no longer existing or working",
+      "sentence": "The archive holds the records of a defunct railway company that closed in 1931.",
+      "sources": [
+        "cb"
+      ]
+    },
+    {
+      "word": "delegate",
+      "pos": "verb / noun",
+      "meaning": "to hand a task to someone; a representative",
+      "sentence": "The director chose to delegate the fieldwork to graduate students while she analyzed the data.",
+      "sources": [
+        "cb"
+      ],
+      "listSaid": "Representative"
+    },
+    {
+      "word": "delineate",
+      "pos": "verb",
+      "meaning": "to describe or mark out exactly",
+      "sentence": "The treaty delineates the border down to the last stream and stone.",
+      "sources": [
+        "reported"
+      ],
+      "forms": [
+        "delineates"
+      ]
+    },
+    {
+      "word": "denote",
+      "pos": "verb",
+      "meaning": "to mean or stand for",
+      "sentence": "On the old map, a small red cross denotes a freshwater spring.",
+      "sources": [
+        "reported"
+      ],
+      "forms": [
+        "denotes"
+      ]
+    },
+    {
+      "word": "denounce",
+      "pos": "verb",
+      "meaning": "to condemn in public",
+      "sentence": "The newspaper denounced the mayor's plan as a gift to the rich.",
+      "sources": [
+        "reported"
+      ],
+      "forms": [
+        "denounced"
+      ]
+    },
+    {
+      "word": "depict",
+      "pos": "verb",
+      "meaning": "to show in a picture or in words",
+      "sentence": "The mural depicts a harvest, with whole families at work in the fields.",
+      "sources": [
+        "reported"
+      ],
+      "forms": [
+        "depicts"
+      ]
+    },
+    {
+      "word": "depleted",
+      "pos": "adjective",
+      "meaning": "used up; greatly reduced",
+      "sentence": "Years of overfishing left the cod population severely depleted.",
+      "sources": [
+        "cb"
+      ],
+      "listSaid": "Empty"
+    },
+    {
+      "word": "deposition",
+      "pos": "noun",
+      "meaning": "a formal statement given under oath",
+      "sentence": "In her deposition, the witness swore that the door had been locked.",
+      "sources": [
+        "reported"
+      ]
+    },
+    {
+      "word": "desultory",
+      "pos": "adjective",
+      "meaning": "lacking plan or purpose; half-hearted",
+      "sentence": "After years of desultory efforts, the city finally committed real funding to restoring the park.",
+      "sources": [
+        "cb"
+      ],
+      "listSaid": "Moving away from"
+    },
+    {
+      "word": "deter",
+      "pos": "verb",
+      "meaning": "to discourage from acting",
+      "sentence": "The plant's bitter leaves deter most grazing animals.",
+      "sources": [
+        "reported"
+      ]
+    },
+    {
+      "word": "deterrence",
+      "pos": "noun",
+      "meaning": "preventing action through fear of consequences",
+      "sentence": "Bright warning colors serve as deterrence, signaling to predators that the frog is toxic.",
+      "sources": [
+        "reported"
+      ]
+    },
+    {
+      "word": "detrimental",
+      "pos": "adjective",
+      "meaning": "harmful",
+      "sentence": "Road salt melts ice quickly but is detrimental to nearby streams.",
+      "sources": [
+        "reported"
+      ]
+    },
+    {
+      "word": "deviate",
+      "pos": "verb",
+      "meaning": "to depart from the usual course",
+      "forms": [
+        "deviates"
+      ],
+      "sentence": "When results deviate sharply from predictions, researchers check their instruments first.",
+      "sources": [
+        "cb"
+      ]
+    },
+    {
+      "word": "diffusion",
+      "pos": "noun",
+      "meaning": "the spreading of something over an area",
+      "sentence": "Trade routes sped the diffusion of papermaking across the continent.",
+      "sources": [
+        "reported"
+      ]
+    },
+    {
+      "word": "diminish",
+      "pos": "verb",
+      "meaning": "to make or become smaller or less",
+      "sentence": "The river's flow has diminished as more water is diverted for farming.",
+      "sources": [
+        "cb"
+      ]
+    },
+    {
+      "word": "diminutive",
+      "pos": "adjective",
+      "meaning": "extremely small",
+      "sentence": "Despite its diminutive size, the shrew must eat almost constantly to stay alive.",
+      "sources": [
+        "reported"
+      ]
+    },
+    {
+      "word": "discernible",
+      "pos": "adjective",
+      "meaning": "able to be noticed or recognized",
+      "sentence": "The effect of the new fertilizer was barely discernible in the first year's harvest.",
+      "sources": [
+        "cb"
+      ]
+    },
+    {
+      "word": "discerning",
+      "pos": "adjective",
+      "meaning": "showing good judgment",
+      "sentence": "A discerning reader will notice that the narrator is hiding something.",
+      "sources": [
+        "reported"
+      ]
+    },
+    {
+      "word": "discontinuous",
+      "pos": "adjective",
+      "meaning": "having gaps or breaks",
+      "sentence": "The rock layers are discontinuous, suggesting that erosion removed parts of the record.",
+      "sources": [
+        "reported"
+      ]
+    },
+    {
+      "word": "discount",
+      "pos": "verb",
+      "meaning": "to treat as unimportant",
+      "sentence": "Officials discounted the early warnings, and the flood caught them unready.",
+      "sources": [
+        "reported"
+      ],
+      "forms": [
+        "discounted"
+      ]
+    },
+    {
+      "word": "discrepancy",
+      "pos": "noun",
+      "meaning": "a difference between things that should match",
+      "sentence": "A discrepancy between the two maps led researchers to the lost settlement.",
+      "sources": [
+        "reported"
+      ]
+    },
+    {
+      "word": "discretion",
+      "pos": "noun",
+      "meaning": "care not to reveal private matters",
+      "sentence": "The tailor was known for discretion and never spoke of his famous clients.",
+      "sources": [
+        "reported"
+      ]
+    },
+    {
+      "word": "dismissive",
+      "pos": "adjective",
+      "meaning": "showing that something isn't worth attention",
+      "sentence": "Critics were dismissive of the comic at first, calling it a childish fad.",
+      "sources": [
+        "reported"
+      ]
+    },
+    {
+      "word": "disorienting",
+      "pos": "adjective",
+      "meaning": "making someone confused or lost",
+      "sentence": "The novel's shifting timeline is deliberately disorienting, mirroring the narrator's memory loss.",
+      "sources": [
+        "cb"
+      ]
+    },
+    {
+      "word": "disparage",
+      "pos": "verb",
+      "meaning": "to speak of as unimportant or bad",
+      "sentence": "Early critics disparaged photography as a mechanical trick rather than an art.",
+      "sources": [
+        "cb"
+      ]
+    },
+    {
+      "word": "disparate",
+      "pos": "adjective",
+      "meaning": "very different; not alike",
+      "sentence": "The exhibit brings together disparate objects, from ancient coins to modern circuit boards.",
+      "sources": [
+        "cb",
+        "reported"
+      ],
+      "listSaid": "Distinct or unique"
+    },
+    {
+      "word": "disparity",
+      "pos": "noun",
+      "meaning": "an unfair or marked difference",
+      "sentence": "The study found a wide disparity in pay between the two groups of nurses.",
+      "sources": [
+        "reported"
+      ]
+    },
+    {
+      "word": "dispassionate",
+      "pos": "adjective",
+      "meaning": "calm and not swayed by emotion",
+      "sentence": "Her dispassionate account of the trial gave both sides equal space.",
+      "sources": [
+        "reported"
+      ]
+    },
+    {
+      "word": "dispersed",
+      "pos": "adjective / verb",
+      "meaning": "spread out over a wide area",
+      "sentence": "Seeds dispersed by the wind can travel several kilometers from the parent plant.",
+      "sources": [
+        "cb"
+      ]
+    },
+    {
+      "word": "dispute",
+      "pos": "verb / noun",
+      "meaning": "to argue against; a disagreement",
+      "sentence": "Few scientists dispute that the climate is warming, but they debate how fast.",
+      "sources": [
+        "cb"
+      ]
+    },
+    {
+      "word": "disseminate",
+      "pos": "verb",
+      "meaning": "to spread widely",
+      "sentence": "Pamphlets helped disseminate the reformers' ideas far beyond the capital.",
+      "sources": [
+        "cb"
+      ]
+    },
+    {
+      "word": "dissonance",
+      "pos": "noun",
+      "meaning": "a lack of harmony or agreement",
+      "sentence": "Critics noted a dissonance between the film's cheerful music and its grim plot.",
+      "sources": [
+        "reported"
+      ]
+    },
+    {
+      "word": "distort",
+      "pos": "verb",
+      "meaning": "to twist out of its true form",
+      "sentence": "The curved mirror distorts every face that passes in front of it.",
+      "sources": [
+        "reported"
+      ],
+      "forms": [
+        "distorts"
+      ]
+    },
+    {
+      "word": "dogmatic",
+      "pos": "adjective",
+      "meaning": "insisting one's beliefs are certainly right",
+      "sentence": "The professor warned against a dogmatic reading of the data that ignored contrary results.",
+      "sources": [
+        "cb"
+      ]
+    },
+    {
+      "word": "earnest",
+      "pos": "adjective",
+      "meaning": "sincere and serious",
+      "sentence": "The young author's earnest tone sets the memoir apart from her ironic contemporaries.",
+      "sources": [
+        "cb"
+      ]
+    },
+    {
+      "word": "efface",
+      "pos": "verb",
+      "meaning": "to rub out; to remove all trace of",
+      "sentence": "Centuries of rain have effaced the names carved on the tomb.",
+      "sources": [
+        "reported"
+      ],
+      "forms": [
+        "effaced"
+      ]
+    },
+    {
+      "word": "effectual",
+      "pos": "adjective",
+      "meaning": "producing the result that was wanted",
+      "sentence": "The new lock proved effectual: no one has broken in since.",
+      "sources": [
+        "reported"
+      ]
+    },
+    {
+      "word": "elude",
+      "pos": "verb",
+      "meaning": "to escape from or avoid cleverly",
+      "sentence": "The fox eluded the dogs by doubling back along the stream.",
+      "sources": [
+        "reported"
+      ],
+      "forms": [
+        "eluded"
+      ]
+    },
+    {
+      "word": "elusive",
+      "pos": "adjective",
+      "meaning": "hard to find, catch or achieve",
+      "sentence": "A cure has remained elusive, though treatments have improved steadily.",
+      "sources": [
+        "cb",
+        "reported"
+      ]
+    },
+    {
+      "word": "emanate",
+      "pos": "verb",
+      "meaning": "to flow out from a source",
+      "sentence": "A smell of fresh bread emanated from the kitchen window.",
+      "sources": [
+        "reported"
+      ],
+      "forms": [
+        "emanated"
+      ]
+    },
+    {
+      "word": "embellish",
+      "pos": "verb",
+      "meaning": "to add decoration or made-up details",
+      "sentence": "Each time he told the story, he embellished it with another shark.",
+      "sources": [
+        "reported"
+      ],
+      "forms": [
+        "embellished"
+      ]
+    },
+    {
+      "word": "emblematic",
+      "pos": "adjective",
+      "meaning": "serving as a symbol of something",
+      "sentence": "The rusted crane is emblematic of the town's lost shipping trade.",
+      "sources": [
+        "reported"
+      ]
+    },
+    {
+      "word": "empirical",
+      "pos": "adjective",
+      "meaning": "based on observation or experiment",
+      "sentence": "The theory was popular, but it lacked empirical support until the 1990s.",
+      "sources": [
+        "cb"
+      ]
+    },
+    {
+      "word": "encompass",
+      "pos": "verb",
+      "meaning": "to include; to surround",
+      "sentence": "The new park will encompass both the wetlands and the old quarry.",
+      "sources": [
+        "cb",
+        "reported"
+      ],
+      "listSaid": "Enclose"
+    },
+    {
+      "word": "encryption",
+      "pos": "noun",
+      "meaning": "converting information into a secret code",
+      "sentence": "Encryption protects patient records as they travel between hospitals.",
+      "sources": [
+        "reported"
+      ]
+    },
+    {
+      "word": "endemic",
+      "pos": "adjective",
+      "meaning": "found regularly in a certain place",
+      "sentence": "The small green parrot is endemic to a single island chain.",
+      "sources": [
+        "reported"
+      ]
+    },
+    {
+      "word": "enduring",
+      "pos": "adjective",
+      "meaning": "lasting a long time",
+      "sentence": "The play's enduring popularity owes much to its timeless themes.",
+      "sources": [
+        "cb"
+      ]
+    },
+    {
+      "word": "engender",
+      "pos": "verb",
+      "meaning": "to give rise to",
+      "sentence": "The open meetings engendered trust between residents and the council.",
+      "sources": [
+        "prep",
+        "reported"
+      ],
+      "forms": [
+        "engendered"
+      ]
+    },
+    {
+      "word": "engulf",
+      "pos": "verb",
+      "meaning": "to surround or cover completely",
+      "forms": [
+        "engulfs"
+      ],
+      "sentence": "Each spring, floodwater engulfs the lowland forest for several weeks.",
+      "sources": [
+        "cb"
+      ]
+    },
+    {
+      "word": "enhance",
+      "pos": "verb",
+      "meaning": "to improve or increase",
+      "sentence": "Adding shade trees can enhance crop yields by reducing heat stress.",
+      "sources": [
+        "reported"
+      ]
+    },
+    {
+      "word": "enigmatic",
+      "pos": "adjective",
+      "meaning": "mysterious; hard to interpret",
+      "sentence": "The enigmatic stone carvings have no known parallel elsewhere in the region.",
+      "sources": [
+        "reported"
+      ]
+    },
+    {
+      "word": "enmity",
+      "pos": "noun",
+      "meaning": "deep hatred between enemies",
+      "sentence": "The enmity between the two families began with a stolen horse.",
+      "sources": [
+        "reported"
+      ]
+    },
+    {
+      "word": "entail",
+      "pos": "verb",
+      "meaning": "to involve as a necessary part",
+      "sentence": "Restoring the ship will entail years of slow and costly work.",
+      "sources": [
+        "reported"
+      ]
+    },
+    {
+      "word": "entanglement",
+      "pos": "noun",
+      "meaning": "a complicated involvement",
+      "sentence": "The museum avoided legal entanglement by returning the disputed artifacts.",
+      "sources": [
+        "reported"
+      ]
+    },
+    {
+      "word": "entrench",
+      "pos": "verb",
+      "meaning": "to establish so firmly that change is hard",
+      "forms": [
+        "entrenching"
+      ],
+      "sentence": "Critics argued the policy would entrench existing inequalities rather than reduce them.",
+      "sources": [
+        "cb"
+      ],
+      "listSaid": "Establishing"
+    },
+    {
+      "word": "enumerate",
+      "pos": "verb",
+      "meaning": "to list one by one",
+      "sentence": "The report enumerates five reasons the bridge design failed.",
+      "sources": [
+        "reported"
+      ]
+    },
+    {
+      "word": "ephemeral",
+      "pos": "adjective",
+      "meaning": "lasting a very short time",
+      "sentence": "The desert flowers are ephemeral, blooming and fading within a day.",
+      "sources": [
+        "reported"
+      ]
+    },
+    {
+      "word": "epitomize",
+      "pos": "verb",
+      "meaning": "to be a perfect example of",
+      "forms": [
+        "epitomizing"
+      ],
+      "sentence": "The cathedral epitomizes the Gothic style, with its pointed arches and towering windows.",
+      "sources": [
+        "cb",
+        "reported"
+      ],
+      "listSaid": "An example or summary"
+    },
+    {
+      "word": "epoch",
+      "pos": "noun",
+      "meaning": "a long period in history",
+      "sentence": "The invention of printing opened a new epoch in the history of learning.",
+      "sources": [
+        "reported"
+      ]
+    },
+    {
+      "word": "equivocal",
+      "pos": "adjective",
+      "meaning": "unclear; open to more than one reading",
+      "forms": [
+        "equivocate"
+      ],
+      "sentence": "The trial's results were equivocal, so the drug was sent for further testing.",
+      "sources": [
+        "reported"
+      ]
+    },
+    {
+      "word": "eschew",
+      "pos": "verb",
+      "meaning": "to deliberately avoid",
+      "sentence": "The architect eschewed ornament, favoring plain concrete and natural light.",
+      "sources": [
+        "reported"
+      ]
+    },
+    {
+      "word": "esoteric",
+      "pos": "adjective",
+      "meaning": "understood by only a few experts",
+      "sentence": "The club debated esoteric points of grammar that no one else cared about.",
+      "sources": [
+        "reported"
+      ]
+    },
+    {
+      "word": "espouse",
+      "pos": "verb",
+      "meaning": "to take up and support a cause or idea",
+      "sentence": "The senator espoused free schooling long before it was popular.",
+      "sources": [
+        "reported"
+      ],
+      "forms": [
+        "espoused"
+      ]
+    },
+    {
+      "word": "established",
+      "pos": "adjective / verb",
+      "meaning": "long-accepted; founded; proven",
+      "sentence": "The study challenged the established view that the species could not survive in salt water.",
+      "sources": [
+        "reported"
+      ]
+    },
+    {
+      "word": "evasion",
+      "pos": "noun",
+      "meaning": "the act of avoiding something",
+      "sentence": "His long reply was pure evasion; he never said where the money went.",
+      "sources": [
+        "reported"
+      ]
+    },
+    {
+      "word": "evince",
+      "pos": "verb",
+      "meaning": "to show clearly; to reveal",
+      "sentence": "The careful stitching evinces the weaver's years of training.",
+      "sources": [
+        "reported"
+      ]
+    },
+    {
+      "word": "exacerbate",
+      "pos": "verb",
+      "meaning": "to make a problem worse",
+      "forms": [
+        "exacerbating"
+      ],
+      "sentence": "Paving over wetlands can exacerbate flooding in nearby towns.",
+      "sources": [
+        "cb",
+        "reported"
+      ]
+    },
+    {
+      "word": "excise",
+      "pos": "verb",
+      "meaning": "to cut out",
+      "sentence": "The director excised an entire scene to keep the film under two hours.",
+      "sources": [
+        "reported"
+      ],
+      "forms": [
+        "excised"
+      ]
+    },
+    {
+      "word": "exemplify",
+      "pos": "verb",
+      "meaning": "to be a typical example of",
+      "forms": [
+        "exemplifies"
+      ],
+      "sentence": "The bridge exemplifies the engineer's belief that function should shape form.",
+      "sources": [
+        "cb"
+      ]
+    },
+    {
+      "word": "exhaustive",
+      "pos": "adjective",
+      "meaning": "thorough; covering everything",
+      "sentence": "After an exhaustive search of the archives, the historian found the missing letter.",
+      "sources": [
+        "cb",
+        "reported"
+      ]
+    },
+    {
+      "word": "expedient",
+      "pos": "adjective",
+      "meaning": "useful now, though perhaps not right",
+      "sentence": "Blaming the storm was expedient, but the real cause was poor planning.",
+      "sources": [
+        "reported"
+      ]
+    },
+    {
+      "word": "expedite",
+      "pos": "verb",
+      "meaning": "to make happen faster",
+      "sentence": "To expedite repairs, the city hired a second crew to work at night.",
+      "sources": [
+        "reported"
+      ]
+    },
+    {
+      "word": "exploit",
+      "pos": "verb",
+      "meaning": "to make full use of; to use unfairly",
+      "forms": [
+        "exploited"
+      ],
+      "sentence": "Some orchids exploit bees by mimicking the scent of a mate.",
+      "sources": [
+        "cb",
+        "reported"
+      ],
+      "listSaid": "Making full use of something"
+    },
+    {
+      "word": "expound",
+      "pos": "verb",
+      "meaning": "to explain in detail",
+      "sentence": "In her final lecture, the physicist expounded on her theory of how stars form.",
+      "sources": [
+        "reported"
+      ]
+    },
+    {
+      "word": "extemporaneous",
+      "pos": "adjective",
+      "meaning": "spoken without notes or planning",
+      "sentence": "Her notes were lost, so she gave an extemporaneous speech.",
+      "sources": [
+        "reported"
+      ]
+    },
+    {
+      "word": "extol",
+      "pos": "verb",
+      "meaning": "to praise highly",
+      "sentence": "Travelers extolled the inn's soup in letters sent all over the country.",
+      "sources": [
+        "reported"
+      ],
+      "forms": [
+        "extolled"
+      ]
+    },
+    {
+      "word": "extraneous",
+      "pos": "adjective",
+      "meaning": "irrelevant; not part of the main matter",
+      "sentence": "The editor cut extraneous details so readers could follow the central argument.",
+      "sources": [
+        "cb",
+        "reported"
+      ]
+    },
+    {
+      "word": "extrapolate",
+      "pos": "verb",
+      "meaning": "to use known facts to predict beyond them",
+      "sentence": "From ten years of data, the team extrapolated the lake's level a century ahead.",
+      "sources": [
+        "reported"
+      ],
+      "forms": [
+        "extrapolated"
+      ]
+    },
+    {
+      "word": "extricate",
+      "pos": "verb",
+      "meaning": "to free from a trap or difficulty",
+      "sentence": "It took an hour to extricate the calf from the mud.",
+      "sources": [
+        "reported"
+      ]
+    },
+    {
+      "word": "fabricate",
+      "pos": "verb",
+      "meaning": "to make or build; to invent falsely",
+      "forms": [
+        "fabricates"
+      ],
+      "sentence": "The lab can fabricate parts thinner than a human hair.",
+      "sources": [
+        "cb"
+      ],
+      "listSaid": "Creates"
+    },
+    {
+      "word": "facile",
+      "pos": "adjective",
+      "meaning": "too simple; shallow",
+      "sentence": "The reviewer dismissed the book's facile explanation of a complex war.",
+      "sources": [
+        "cb"
+      ]
+    },
+    {
+      "word": "faintly",
+      "pos": "adverb",
+      "meaning": "barely; weakly",
+      "sentence": "The ink had faded, and the signature was only faintly visible.",
+      "sources": [
+        "cb"
+      ]
+    },
+    {
+      "word": "feasible",
+      "pos": "adjective",
+      "meaning": "possible and practical to do",
+      "sentence": "Engineers judged the tunnel feasible but far too expensive.",
+      "sources": [
+        "reported"
+      ]
+    },
+    {
+      "word": "feral",
+      "pos": "adjective",
+      "meaning": "wild after once being tame",
+      "sentence": "The feral cats behind the theater descend from pets left there long ago.",
+      "sources": [
+        "reported"
+      ]
+    },
+    {
+      "word": "fidelity",
+      "pos": "noun",
+      "meaning": "loyalty; closeness to an original",
+      "sentence": "The translator was praised for her fidelity to the poem's plain style.",
+      "sources": [
+        "reported"
+      ]
+    },
+    {
+      "word": "fiscal",
+      "pos": "adjective",
+      "meaning": "having to do with public money",
+      "sentence": "The town's fiscal troubles began when its largest taxpayer moved away.",
+      "sources": [
+        "reported"
+      ]
+    },
+    {
+      "word": "foment",
+      "pos": "verb",
+      "meaning": "to stir up trouble",
+      "sentence": "Agents were sent to foment unrest in the rival's capital.",
+      "sources": [
+        "reported"
+      ]
+    },
+    {
+      "word": "forage",
+      "pos": "verb",
+      "meaning": "to search for food",
+      "sentence": "Bats forage mostly at dusk, when insects are most active.",
+      "sources": [
+        "reported"
+      ]
+    },
+    {
+      "word": "forestall",
+      "pos": "verb",
+      "meaning": "to stop something by acting first",
+      "sentence": "The owner raised wages to forestall a strike.",
+      "sources": [
+        "reported"
+      ]
+    },
+    {
+      "word": "foretell",
+      "pos": "verb",
+      "meaning": "to predict",
+      "forms": [
+        "foretells"
+      ],
+      "sentence": "Some farmers believe the timing of the first frost can foretell a harsh winter.",
+      "sources": [
+        "cb"
+      ]
+    },
+    {
+      "word": "forfeiture",
+      "pos": "noun",
+      "meaning": "the loss of something as a penalty",
+      "sentence": "Missing the deadline meant forfeiture of the research grant.",
+      "sources": [
+        "cb"
+      ],
+      "listSaid": "giving something up"
+    },
+    {
+      "word": "former / latter",
+      "pos": "noun phrase",
+      "meaning": "the first / the second of two things named",
+      "sentence": "Of the two methods, the former is cheaper, but the latter is more accurate.",
+      "sources": [
+        "reported"
+      ]
+    },
+    {
+      "word": "forsake",
+      "pos": "verb",
+      "meaning": "to abandon completely",
+      "sentence": "He would not forsake his old dog, even when it could no longer walk.",
+      "sources": [
+        "reported"
+      ]
+    },
+    {
+      "word": "fortify",
+      "pos": "verb",
+      "meaning": "to make stronger",
+      "sentence": "Workers fortified the seawall with ten thousand sandbags.",
+      "sources": [
+        "reported"
+      ],
+      "forms": [
+        "fortified"
+      ]
+    },
+    {
+      "word": "fraudulent",
+      "pos": "adjective",
+      "meaning": "meant to cheat people",
+      "sentence": "The bank refunded customers for the fraudulent charges on their cards.",
+      "sources": [
+        "reported"
+      ]
+    },
+    {
+      "word": "frugal",
+      "pos": "adjective",
+      "meaning": "careful not to waste money",
+      "sentence": "The frugal couple mended their coats and saved for a house.",
+      "sources": [
+        "reported"
+      ]
+    },
+    {
+      "word": "fruitless",
+      "pos": "adjective",
+      "meaning": "producing no useful result",
+      "sentence": "After weeks of fruitless digging, the team moved to a new site.",
+      "sources": [
+        "cb"
+      ]
+    },
+    {
+      "word": "grapple",
+      "pos": "verb",
+      "meaning": "to struggle to deal with",
+      "sentence": "Coastal cities are grappling with how to protect homes from rising seas.",
+      "sources": [
+        "cb"
+      ]
+    },
+    {
+      "word": "gratify",
+      "pos": "verb",
+      "meaning": "to please or satisfy",
+      "sentence": "It gratified the teacher to see her shyest pupil take the stage.",
+      "sources": [
+        "reported"
+      ],
+      "forms": [
+        "gratified"
+      ]
+    },
+    {
+      "word": "guardedness",
+      "pos": "noun",
+      "meaning": "caution about showing what one thinks",
+      "sentence": "The spy's guardedness faded only when he spoke of his childhood.",
+      "sources": [
+        "reported"
+      ]
+    },
+    {
+      "word": "habituate",
+      "pos": "verb",
+      "meaning": "to make used to something",
+      "sentence": "The keepers slowly habituated the young elephants to the sound of trucks.",
+      "sources": [
+        "reported"
+      ],
+      "forms": [
+        "habituated"
+      ]
+    },
+    {
+      "word": "hallmark",
+      "pos": "noun",
+      "meaning": "a feature typical of someone or something",
+      "sentence": "Long, winding sentences are a hallmark of the author's late novels.",
+      "sources": [
+        "reported"
+      ]
+    },
+    {
+      "word": "halt",
+      "pos": "verb",
+      "meaning": "to stop",
+      "sentence": "The company halted production after testers found a flaw in the design.",
+      "sources": [
+        "reported"
+      ]
+    },
+    {
+      "word": "haphazard",
+      "pos": "adjective",
+      "meaning": "random; lacking a plan",
+      "sentence": "The town grew in a haphazard way, with streets added wherever land was cheap.",
+      "sources": [
+        "cb"
+      ]
+    },
+    {
+      "word": "harbinger",
+      "pos": "noun",
+      "meaning": "a sign of what is to come",
+      "sentence": "The first swallow is a welcome harbinger of spring.",
+      "sources": [
+        "reported"
+      ]
+    },
+    {
+      "word": "hastily",
+      "pos": "adverb",
+      "meaning": "quickly, often carelessly",
+      "sentence": "The hastily written report contained several errors in its tables.",
+      "sources": [
+        "cb"
+      ]
+    },
+    {
+      "word": "haughty",
+      "pos": "adjective",
+      "meaning": "arrogantly superior",
+      "sentence": "The critic's haughty tone alienated readers who might have agreed with him.",
+      "sources": [
+        "reported"
+      ]
+    },
+    {
+      "word": "heterogeneous",
+      "pos": "adjective",
+      "meaning": "made up of many different kinds",
+      "sentence": "The class was heterogeneous, with students from nine countries and all ages.",
+      "sources": [
+        "reported"
+      ]
+    },
+    {
+      "word": "hinder",
+      "pos": "verb",
+      "meaning": "to slow or get in the way of",
+      "sentence": "Thick fog hindered the search for the missing boat.",
+      "sources": [
+        "reported"
+      ],
+      "forms": [
+        "hindered"
+      ]
+    },
+    {
+      "word": "homogeneous",
+      "pos": "adjective",
+      "meaning": "all of the same kind; uniform",
+      "sentence": "Unlike the homogeneous forests of the north, the southern woods mix dozens of tree species.",
+      "sources": [
+        "cb",
+        "reported"
+      ]
+    },
+    {
+      "word": "hyperbole",
+      "pos": "noun",
+      "meaning": "obvious exaggeration",
+      "sentence": "Saying that the bag weighed a ton was hyperbole, though it was certainly heavy.",
+      "sources": [
+        "reported"
+      ]
+    },
+    {
+      "word": "iconoclastic",
+      "pos": "adjective",
+      "meaning": "attacking established beliefs or traditions",
+      "forms": [
+        "iconoclasm",
+        "iconoclast"
+      ],
+      "sentence": "The iconoclastic composer abandoned melody altogether, outraging early audiences.",
+      "sources": [
+        "reported"
+      ]
+    },
+    {
+      "word": "idiosyncratic",
+      "pos": "adjective",
+      "meaning": "unusual in a way particular to one person",
+      "sentence": "The poet's idiosyncratic punctuation puzzled her first editors.",
+      "sources": [
+        "prep",
+        "reported"
+      ]
+    },
+    {
+      "word": "imbue",
+      "pos": "verb",
+      "meaning": "to fill with a feeling or quality",
+      "sentence": "The composer imbued the march with a quiet sadness.",
+      "sources": [
+        "reported"
+      ],
+      "forms": [
+        "imbued"
+      ]
+    },
+    {
+      "word": "imitate",
+      "pos": "verb",
+      "meaning": "to copy",
+      "forms": [
+        "imitated"
+      ],
+      "sentence": "Young songbirds imitate adult calls, slowly refining their own songs.",
+      "sources": [
+        "cb"
+      ]
+    },
+    {
+      "word": "immaterial",
+      "pos": "adjective",
+      "meaning": "irrelevant; not important",
+      "sentence": "The color of the sample is immaterial to the test, which measures only its mass.",
+      "sources": [
+        "reported"
+      ]
+    },
+    {
+      "word": "immature",
+      "pos": "adjective",
+      "meaning": "not fully developed",
+      "sentence": "Immature fruit contains chemicals that discourage animals from eating it too early.",
+      "sources": [
+        "cb"
+      ]
+    },
+    {
+      "word": "imminent",
+      "pos": "adjective",
+      "meaning": "about to happen",
+      "sentence": "Rising pressure readings warned that an eruption was imminent.",
+      "sources": [
+        "cb"
+      ]
+    },
+    {
+      "word": "immoderate",
+      "pos": "adjective",
+      "meaning": "going beyond reasonable limits",
+      "sentence": "The gardener's immoderate watering rotted the seedlings' roots.",
+      "sources": [
+        "reported"
+      ]
+    },
+    {
+      "word": "impart",
+      "pos": "verb",
+      "meaning": "to give or pass on (knowledge, a quality)",
+      "sentence": "Oak barrels impart a subtle vanilla flavor to the vinegar.",
+      "sources": [
+        "reported"
+      ]
+    },
+    {
+      "word": "impartial",
+      "pos": "adjective",
+      "meaning": "fair; not taking sides",
+      "sentence": "An impartial panel reviewed the data from both companies.",
+      "sources": [
+        "reported"
+      ]
+    },
+    {
+      "word": "impede",
+      "pos": "verb",
+      "meaning": "to block or delay movement",
+      "sentence": "Fallen trees impeded the rescue trucks for most of the day.",
+      "sources": [
+        "reported"
+      ],
+      "forms": [
+        "impeded"
+      ]
+    },
+    {
+      "word": "impending",
+      "pos": "adjective",
+      "meaning": "about to happen",
+      "sentence": "Animals often move to higher ground before an impending flood.",
+      "sources": [
+        "cb"
+      ]
+    },
+    {
+      "word": "imperative",
+      "pos": "adjective",
+      "meaning": "absolutely necessary; urgent",
+      "sentence": "With the river rising, it was imperative that the archive be moved to higher ground.",
+      "sources": [
+        "reported"
+      ]
+    },
+    {
+      "word": "imperceptible",
+      "pos": "adjective",
+      "meaning": "too small or subtle to notice",
+      "sentence": "The glacier's movement is imperceptible day to day but dramatic over a century.",
+      "sources": [
+        "cb",
+        "reported"
+      ]
+    },
+    {
+      "word": "imperious",
+      "pos": "adjective",
+      "meaning": "bossy, expecting to be obeyed",
+      "sentence": "With an imperious wave of the hand, the duke ordered everyone out.",
+      "sources": [
+        "reported"
+      ]
+    },
+    {
+      "word": "impertinent",
+      "pos": "adjective",
+      "meaning": "rude and lacking respect",
+      "sentence": "The judge scolded the lawyer for making an impertinent joke.",
+      "sources": [
+        "reported"
+      ]
+    },
+    {
+      "word": "impervious",
+      "pos": "adjective",
+      "meaning": "not affected by; letting nothing through",
+      "sentence": "The wax makes the cloth impervious to rain.",
+      "sources": [
+        "reported"
+      ]
+    },
+    {
+      "word": "implausible",
+      "pos": "adjective",
+      "meaning": "hard to believe",
+      "sentence": "The excuse was implausible: no dog could have eaten a laptop.",
+      "sources": [
+        "reported"
+      ]
+    },
+    {
+      "word": "implicate",
+      "pos": "verb",
+      "meaning": "to show someone was involved in a crime",
+      "sentence": "The muddy boots implicated the gardener in the theft.",
+      "sources": [
+        "reported"
+      ],
+      "forms": [
+        "implicated"
+      ]
+    },
+    {
+      "word": "implication",
+      "pos": "noun",
+      "meaning": "a suggested meaning or likely consequence",
+      "sentence": "The implication of the findings is that the vaccine may work against related viruses.",
+      "sources": [
+        "cb"
+      ]
+    },
+    {
+      "word": "impromptu",
+      "pos": "adjective",
+      "meaning": "done on the spur of the moment",
+      "sentence": "When the train broke down, a passenger with a guitar gave an impromptu concert.",
+      "sources": [
+        "reported"
+      ]
+    },
+    {
+      "word": "impugn",
+      "pos": "verb",
+      "meaning": "to call into question as false",
+      "sentence": "The rival lab impugned the findings, hinting that the data had been invented.",
+      "sources": [
+        "reported"
+      ],
+      "forms": [
+        "impugned"
+      ]
+    },
+    {
+      "word": "inadequate",
+      "pos": "adjective",
+      "meaning": "not enough or not good enough",
+      "sentence": "The old drainage system proved inadequate for the city's growing population.",
+      "sources": [
+        "cb"
+      ],
+      "listSaid": "Something with low-quality"
+    },
+    {
+      "word": "inadvertently",
+      "pos": "adverb",
+      "meaning": "without meaning to",
+      "sentence": "By clearing the brush, the settlers inadvertently destroyed the quail's nesting grounds.",
+      "sources": [
+        "cb"
+      ]
+    },
+    {
+      "word": "inane",
+      "pos": "adjective",
+      "meaning": "silly and without meaning",
+      "sentence": "The host filled the silence with inane chatter about his socks.",
+      "sources": [
+        "reported"
+      ]
+    },
+    {
+      "word": "inaugurate",
+      "pos": "verb",
+      "meaning": "to begin formally",
+      "sentence": "The queen inaugurated the bridge by cutting a blue ribbon.",
+      "sources": [
+        "reported"
+      ],
+      "forms": [
+        "inaugurated"
+      ]
+    },
+    {
+      "word": "incipient",
+      "pos": "adjective",
+      "meaning": "just beginning to develop",
+      "sentence": "The dentist caught the incipient decay before it reached the nerve.",
+      "sources": [
+        "reported"
+      ]
+    },
+    {
+      "word": "incongruous",
+      "pos": "adjective",
+      "meaning": "out of place; not fitting with the rest",
+      "sentence": "A plastic chair looked incongruous among the palace's gilded thrones.",
+      "sources": [
+        "reported"
+      ]
+    },
+    {
+      "word": "inconsequential",
+      "pos": "adjective",
+      "meaning": "unimportant",
+      "sentence": "What seemed an inconsequential mutation turned out to make the bacteria resistant to the drug.",
+      "sources": [
+        "cb",
+        "reported"
+      ]
+    },
+    {
+      "word": "inconsistency",
+      "pos": "noun",
+      "meaning": "a contradiction between things that should agree",
+      "forms": [
+        "inconsistencies"
+      ],
+      "sentence": "Inconsistencies in the ship's log suggest the captain changed course in secret.",
+      "sources": [
+        "reported"
+      ]
+    },
+    {
+      "word": "inconspicuous",
+      "pos": "adjective",
+      "meaning": "not easily noticed",
+      "sentence": "The moth's mottled wings keep it inconspicuous against tree bark.",
+      "sources": [
+        "cb",
+        "reported"
+      ]
+    },
+    {
+      "word": "incredulous",
+      "pos": "adjective",
+      "meaning": "unwilling or unable to believe",
+      "sentence": "She gave an incredulous laugh when told that she had won the car.",
+      "sources": [
+        "reported"
+      ]
+    },
+    {
+      "word": "incremental",
+      "pos": "adjective",
+      "meaning": "happening in small steps",
+      "sentence": "Progress was incremental: each new engine was only slightly better than the last.",
+      "sources": [
+        "reported"
+      ]
+    },
+    {
+      "word": "inculcate",
+      "pos": "verb",
+      "meaning": "to teach by constant repetition",
+      "sentence": "The coach inculcated good habits by repeating the same drills daily.",
+      "sources": [
+        "reported"
+      ],
+      "forms": [
+        "inculcated"
+      ]
+    },
+    {
+      "word": "indebted",
+      "pos": "adjective",
+      "meaning": "owing thanks or money",
+      "sentence": "The author said that she was indebted to the librarians who found the letters.",
+      "sources": [
+        "reported"
+      ]
+    },
+    {
+      "word": "indecipherable",
+      "pos": "adjective",
+      "meaning": "impossible to read",
+      "sentence": "Water had made the last page of the diary indecipherable.",
+      "sources": [
+        "reported"
+      ]
+    },
+    {
+      "word": "indispensable",
+      "pos": "adjective",
+      "meaning": "absolutely necessary",
+      "sentence": "Local guides proved indispensable to the expedition's survey of the canyon.",
+      "sources": [
+        "reported"
+      ]
+    },
+    {
+      "word": "individualistic",
+      "pos": "adjective",
+      "meaning": "favoring independence over the group",
+      "sentence": "The painter's individualistic style set him apart from the movement he helped found.",
+      "sources": [
+        "cb"
+      ],
+      "listSaid": "Something that happens alone"
+    },
+    {
+      "word": "indolence",
+      "pos": "noun",
+      "meaning": "laziness",
+      "sentence": "The coach mistook the player's exhaustion for indolence and benched her.",
+      "sources": [
+        "reported"
+      ]
+    },
+    {
+      "word": "induce",
+      "pos": "verb",
+      "meaning": "to cause or bring about",
+      "sentence": "Bright light at night can induce some plants to flower early.",
+      "sources": [
+        "prep",
+        "reported"
+      ]
+    },
+    {
+      "word": "ineluctable",
+      "pos": "adjective",
+      "meaning": "impossible to avoid",
+      "sentence": "The novel treats the village's decline as ineluctable, the work of tides no one can stop.",
+      "sources": [
+        "prep",
+        "reported"
+      ]
+    },
+    {
+      "word": "inequitable",
+      "pos": "adjective",
+      "meaning": "unfair; unjust",
+      "sentence": "Critics called the funding formula inequitable because rural schools received far less.",
+      "sources": [
+        "reported"
+      ]
+    },
+    {
+      "word": "inertia",
+      "pos": "noun",
+      "meaning": "a tendency to stay unchanged",
+      "sentence": "Out of sheer inertia, the office kept using a form that no one needed.",
+      "sources": [
+        "reported"
+      ]
+    },
+    {
+      "word": "inevitable",
+      "pos": "adjective",
+      "meaning": "certain to happen; unavoidable",
+      "sentence": "Some delay was inevitable once the shipment was caught in the storm.",
+      "sources": [
+        "cb"
+      ]
+    },
+    {
+      "word": "inexplicable",
+      "pos": "adjective",
+      "meaning": "impossible to explain",
+      "sentence": "The sudden disappearance of the colony remained inexplicable for centuries.",
+      "sources": [
+        "cb"
+      ]
+    },
+    {
+      "word": "inextricable",
+      "pos": "adjective",
+      "meaning": "impossible to separate or escape",
+      "sentence": "In the epic, myth and history form an inextricable tangle.",
+      "sources": [
+        "reported"
+      ]
+    },
+    {
+      "word": "infallible",
+      "pos": "adjective",
+      "meaning": "never wrong",
+      "sentence": "Even the most trusted instruments are not infallible, so readings are always double-checked.",
+      "sources": [
+        "cb"
+      ],
+      "listSaid": "Being accurate"
+    },
+    {
+      "word": "inimical",
+      "pos": "adjective",
+      "meaning": "harmful or hostile to",
+      "sentence": "The dry, salty air was inimical to the growth of roses.",
+      "sources": [
+        "reported"
+      ]
+    },
+    {
+      "word": "innocuous",
+      "pos": "adjective",
+      "meaning": "harmless; not offensive",
+      "sentence": "The snake looks dangerous but is entirely innocuous to humans.",
+      "sources": [
+        "cb",
+        "reported"
+      ]
+    },
+    {
+      "word": "insolent",
+      "pos": "adjective",
+      "meaning": "boldly rude",
+      "sentence": "The insolent page yawned while the king was speaking.",
+      "sources": [
+        "reported"
+      ]
+    },
+    {
+      "word": "insolvency",
+      "pos": "noun",
+      "meaning": "being unable to pay what is owed",
+      "sentence": "Faced with insolvency, the airline sold its planes to pay its debts.",
+      "sources": [
+        "reported"
+      ]
+    },
+    {
+      "word": "insular",
+      "pos": "adjective",
+      "meaning": "closed to outside people and ideas",
+      "sentence": "The insular town had little interest in news from the outside world.",
+      "sources": [
+        "reported"
+      ]
+    },
+    {
+      "word": "insuperable",
+      "pos": "adjective",
+      "meaning": "impossible to defeat or solve",
+      "sentence": "With no fuel and no radio, the crew faced seemingly insuperable odds.",
+      "sources": [
+        "reported"
+      ]
+    },
+    {
+      "word": "insurmountable",
+      "pos": "adjective",
+      "meaning": "too great to be overcome",
+      "sentence": "The cost looked insurmountable until a thousand neighbors each gave a little.",
+      "sources": [
+        "reported"
+      ]
+    },
+    {
+      "word": "integral",
+      "pos": "adjective",
+      "meaning": "necessary to make something whole",
+      "sentence": "Music is integral to the ceremony, which cannot begin without a drum.",
+      "sources": [
+        "reported"
+      ]
+    },
+    {
+      "word": "intercede",
+      "pos": "verb",
+      "meaning": "to step in on someone's behalf",
+      "sentence": "When the two captains refused to speak, an older sailor interceded to settle the matter.",
+      "sources": [
+        "reported"
+      ],
+      "forms": [
+        "interceded"
+      ]
+    },
+    {
+      "word": "interject",
+      "pos": "verb",
+      "meaning": "to insert a remark while someone else is speaking",
+      "forms": [
+        "interjected"
+      ],
+      "sentence": "During the debate, the moderator interjected to correct a misquoted figure.",
+      "sources": [
+        "cb"
+      ],
+      "listSaid": "Suddenly inserted between other things"
+    },
+    {
+      "word": "intermingle",
+      "pos": "verb",
+      "meaning": "to mix together",
+      "sentence": "At the port, languages from three continents intermingled in the streets.",
+      "sources": [
+        "reported"
+      ],
+      "forms": [
+        "intermingled"
+      ]
+    },
+    {
+      "word": "intricate",
+      "pos": "adjective",
+      "meaning": "having many small, detailed parts",
+      "sentence": "The watch's intricate workings include more than three hundred pieces.",
+      "sources": [
+        "reported"
+      ]
+    },
+    {
+      "word": "inure",
+      "pos": "verb",
+      "meaning": "to make used to something unpleasant",
+      "sentence": "Years at sea had inured the cook to storms.",
+      "sources": [
+        "reported"
+      ],
+      "forms": [
+        "inured"
+      ]
+    },
+    {
+      "word": "invalidate",
+      "pos": "verb",
+      "meaning": "to make no longer legal or correct",
+      "sentence": "A missing signature invalidated the contract.",
+      "sources": [
+        "reported"
+      ],
+      "forms": [
+        "invalidated"
+      ]
+    },
+    {
+      "word": "invariable",
+      "pos": "adjective",
+      "meaning": "never changing",
+      "sentence": "The comet's path is not invariable; passing planets shift it slightly each time.",
+      "sources": [
+        "reported"
+      ]
+    },
+    {
+      "word": "invoke",
+      "pos": "verb",
+      "meaning": "to call on a law, name or idea for support",
+      "sentence": "The speaker invoked the city's founders to win over the crowd.",
+      "sources": [
+        "reported"
+      ],
+      "forms": [
+        "invoked"
+      ]
+    },
+    {
+      "word": "irreproachable",
+      "pos": "adjective",
+      "meaning": "free from any fault or blame",
+      "sentence": "Even her rivals admitted that the judge's conduct was irreproachable.",
+      "sources": [
+        "reported"
+      ]
+    },
+    {
+      "word": "itemize",
+      "pos": "verb",
+      "meaning": "to list item by item",
+      "sentence": "The grant application asks applicants to itemize every expected cost.",
+      "sources": [
+        "reported"
+      ]
+    },
+    {
+      "word": "iterative",
+      "pos": "adjective",
+      "meaning": "repeated, improving each time",
+      "sentence": "Design is an iterative process: build a model, test it, fix it, and start over.",
+      "sources": [
+        "reported"
+      ]
+    },
+    {
+      "word": "juxtaposition",
+      "pos": "noun",
+      "meaning": "placing things side by side to compare",
+      "sentence": "The juxtaposition of the two portraits makes the king look small.",
+      "sources": [
+        "reported"
+      ]
+    },
+    {
+      "word": "lambaste",
+      "pos": "verb",
+      "meaning": "to criticize harshly",
+      "sentence": "Reviewers lambasted the sequel as lazy and far too long.",
+      "sources": [
+        "reported"
+      ],
+      "forms": [
+        "lambasted"
+      ]
+    },
+    {
+      "word": "lament",
+      "pos": "verb",
+      "meaning": "to express sorrow or regret about",
+      "sentence": "Residents lamented the closing of the town's last bookstore.",
+      "sources": [
+        "reported"
+      ]
+    },
+    {
+      "word": "latent",
+      "pos": "adjective",
+      "meaning": "present but not yet active or visible",
+      "sentence": "The virus can remain latent for years before causing symptoms.",
+      "sources": [
+        "cb"
+      ]
+    },
+    {
+      "word": "latitude",
+      "pos": "noun",
+      "meaning": "freedom to act as one likes",
+      "sentence": "The teacher gave students wide latitude in choosing their topics.",
+      "sources": [
+        "reported"
+      ]
+    },
+    {
+      "word": "legitimize",
+      "pos": "verb",
+      "meaning": "to make acceptable or lawful",
+      "sentence": "The award helped legitimize comics as a serious form of art.",
+      "sources": [
+        "reported"
+      ]
+    },
+    {
+      "word": "lethargic",
+      "pos": "adjective",
+      "meaning": "lacking energy; sluggish",
+      "sentence": "The heat left the lions too lethargic to lift their heads.",
+      "sources": [
+        "reported"
+      ]
+    },
+    {
+      "word": "lineage",
+      "pos": "noun",
+      "meaning": "a line of family descent",
+      "sentence": "The chief traced her lineage back through eleven generations.",
+      "sources": [
+        "reported"
+      ]
+    },
+    {
+      "word": "lucrative",
+      "pos": "adjective",
+      "meaning": "producing a lot of money; profitable",
+      "sentence": "The spice trade was so lucrative that rival nations fought for control of the islands.",
+      "sources": [
+        "cb"
+      ]
+    },
+    {
+      "word": "ludicrous",
+      "pos": "adjective",
+      "meaning": "so foolish that it is laughable",
+      "sentence": "The idea of a flying ship once seemed ludicrous to serious engineers.",
+      "sources": [
+        "reported"
+      ]
+    },
+    {
+      "word": "magnify",
+      "pos": "verb",
+      "meaning": "to make larger or more intense",
+      "sentence": "The empty hall magnified every cough and whisper.",
+      "sources": [
+        "reported"
+      ],
+      "forms": [
+        "magnified"
+      ]
+    },
+    {
+      "word": "malicious",
+      "pos": "adjective",
+      "meaning": "meant to hurt someone",
+      "sentence": "The rumor was malicious, invented to cost the baker his customers.",
+      "sources": [
+        "reported"
+      ]
+    },
+    {
+      "word": "malign",
+      "pos": "verb",
+      "meaning": "to speak unfairly badly of",
+      "sentence": "The inventor was maligned in the press, though his design was later proven sound.",
+      "sources": [
+        "reported"
+      ]
+    },
+    {
+      "word": "mandate",
+      "pos": "verb",
+      "meaning": "to officially require",
+      "sentence": "A new law mandates smoke alarms in every bedroom.",
+      "sources": [
+        "reported"
+      ],
+      "forms": [
+        "mandates"
+      ]
+    },
+    {
+      "word": "manifest",
+      "pos": "verb / adjective",
+      "meaning": "to show clearly; obvious",
+      "forms": [
+        "manifest in"
+      ],
+      "sentence": "The stress of the drought manifested in smaller, paler leaves.",
+      "sources": [
+        "cb",
+        "reported"
+      ]
+    },
+    {
+      "word": "mediated",
+      "pos": "adjective / verb",
+      "meaning": "brought about or shaped through something in between",
+      "sentence": "The effect of diet on mood appears to be mediated by bacteria in the gut.",
+      "sources": [
+        "cb"
+      ],
+      "listSaid": "Influenced or affected by something"
+    },
+    {
+      "word": "meticulously",
+      "pos": "adverb",
+      "meaning": "with great care and attention to detail",
+      "sentence": "The conservator meticulously removed centuries of grime from the fresco.",
+      "sources": [
+        "reported"
+      ]
+    },
+    {
+      "word": "misanthropic",
+      "pos": "adjective",
+      "meaning": "disliking people in general",
+      "sentence": "The novel's misanthropic narrator gradually softens as he befriends his neighbors.",
+      "sources": [
+        "cb"
+      ]
+    },
+    {
+      "word": "misattribute",
+      "pos": "verb",
+      "meaning": "to credit to the wrong person or cause",
+      "sentence": "The famous line is often misattributed to a poet who never wrote it.",
+      "sources": [
+        "reported"
+      ],
+      "forms": [
+        "misattributed"
+      ]
+    },
+    {
+      "word": "misconstrue",
+      "pos": "verb",
+      "meaning": "to misunderstand the meaning of",
+      "sentence": "Early readers misconstrued the satire as a sincere argument.",
+      "sources": [
+        "reported"
+      ]
+    },
+    {
+      "word": "moderation",
+      "pos": "noun",
+      "meaning": "avoiding extremes; keeping within limits",
+      "sentence": "The doctor recommended moderation rather than cutting sugar out entirely.",
+      "sources": [
+        "cb"
+      ],
+      "listSaid": "Less"
+    },
+    {
+      "word": "modesty",
+      "pos": "noun",
+      "meaning": "not boasting about oneself; plainness",
+      "sentence": "Despite her discoveries, the astronomer spoke of her work with notable modesty.",
+      "sources": [
+        "reported"
+      ]
+    },
+    {
+      "word": "modulate",
+      "pos": "verb",
+      "meaning": "to adjust the strength or tone of",
+      "sentence": "The actor modulated his voice from a roar to a whisper.",
+      "sources": [
+        "reported"
+      ],
+      "forms": [
+        "modulated"
+      ]
+    },
+    {
+      "word": "monetize",
+      "pos": "verb",
+      "meaning": "to earn money from",
+      "sentence": "The museum struggled to monetize its online archive without putting it behind a paywall.",
+      "sources": [
+        "reported"
+      ]
+    },
+    {
+      "word": "multifaceted",
+      "pos": "adjective",
+      "meaning": "having many sides or aspects",
+      "sentence": "Poverty is a multifaceted problem that no single policy can solve.",
+      "sources": [
+        "cb",
+        "reported"
+      ]
+    },
+    {
+      "word": "multifarious",
+      "pos": "adjective",
+      "meaning": "of many different kinds; varied",
+      "sentence": "The reef supports multifarious life, from tiny shrimp to reef sharks.",
+      "sources": [
+        "reported"
+      ]
+    },
+    {
+      "word": "myriad",
+      "pos": "adjective",
+      "meaning": "too many to count",
+      "sentence": "The reef shelters myriad species, many of which have never been named.",
+      "sources": [
+        "reported"
+      ]
+    },
+    {
+      "word": "nebulous",
+      "pos": "adjective",
+      "meaning": "unclear and lacking definite form",
+      "sentence": "His nebulous goals, such as doing something big, gave the team little to work with.",
+      "sources": [
+        "reported"
+      ]
+    },
+    {
+      "word": "negate",
+      "pos": "verb",
+      "meaning": "to cancel out; to make ineffective",
+      "forms": [
+        "negating"
+      ],
+      "sentence": "Overwatering can negate the benefits of the new fertilizer.",
+      "sources": [
+        "cb"
+      ],
+      "listSaid": "Reversing"
+    },
+    {
+      "word": "nominal",
+      "pos": "adjective",
+      "meaning": "in name only; very small",
+      "sentence": "The king was the nominal ruler, but his minister made every decision.",
+      "sources": [
+        "reported"
+      ]
+    },
+    {
+      "word": "nonchalance",
+      "pos": "noun",
+      "meaning": "a relaxed lack of concern",
+      "sentence": "The pilot described the emergency landing with such nonchalance that reporters laughed.",
+      "sources": [
+        "reported"
+      ]
+    },
+    {
+      "word": "notional",
+      "pos": "adjective",
+      "meaning": "existing only as an idea; theoretical",
+      "sentence": "The map shows a notional border that was never actually surveyed.",
+      "sources": [
+        "cb"
+      ]
+    },
+    {
+      "word": "nuanced",
+      "pos": "adjective",
+      "meaning": "showing subtle differences",
+      "sentence": "The biography offers a nuanced portrait, neither praising nor condemning its subject.",
+      "sources": [
+        "cb"
+      ]
+    },
+    {
+      "word": "oblique",
+      "pos": "adjective",
+      "meaning": "indirect; slanting",
+      "sentence": "She made only an oblique reference to the quarrel, never naming it.",
+      "sources": [
+        "reported"
+      ]
+    },
+    {
+      "word": "obscure",
+      "pos": "adjective / verb",
+      "meaning": "unclear or little known; to hide",
+      "sentence": "The poet remained obscure during her lifetime and was celebrated only decades later.",
+      "sources": [
+        "cb"
+      ],
+      "listSaid": "Hidden or concealed"
+    },
+    {
+      "word": "obstinate",
+      "pos": "adjective",
+      "meaning": "stubbornly refusing to change",
+      "sentence": "The obstinate mule would not cross the bridge, no matter who pulled.",
+      "sources": [
+        "reported"
+      ]
+    },
+    {
+      "word": "obviate",
+      "pos": "verb",
+      "meaning": "to remove the need for",
+      "forms": [
+        "obviated"
+      ],
+      "sentence": "The new sensor obviated the need for divers to inspect the pipeline by hand.",
+      "sources": [
+        "cb",
+        "reported"
+      ]
+    },
+    {
+      "word": "occlude",
+      "pos": "verb",
+      "meaning": "to block or cover",
+      "sentence": "Ivy had grown so thick that it occluded the window.",
+      "sources": [
+        "reported"
+      ],
+      "forms": [
+        "occluded"
+      ]
+    },
+    {
+      "word": "onerous",
+      "pos": "adjective",
+      "meaning": "heavy and tiring, as a duty",
+      "sentence": "Copying the records by hand was an onerous task that took all winter.",
+      "sources": [
+        "reported"
+      ]
+    },
+    {
+      "word": "opaque",
+      "pos": "adjective",
+      "meaning": "not letting light through; hard to understand",
+      "sentence": "The glass is opaque, so passersby cannot see into the office.",
+      "sources": [
+        "reported"
+      ]
+    },
+    {
+      "word": "optimal",
+      "pos": "adjective",
+      "meaning": "best; most favorable",
+      "sentence": "The team tested dozens of temperatures to find the optimal one for growing the crystals.",
+      "sources": [
+        "reported"
+      ]
+    },
+    {
+      "word": "ornamental",
+      "pos": "adjective",
+      "meaning": "serving mainly as decoration",
+      "sentence": "The carvings, once thought ornamental, may have recorded astronomical events.",
+      "sources": [
+        "cb"
+      ]
+    },
+    {
+      "word": "ostentatious",
+      "pos": "adjective",
+      "meaning": "showy, meant to impress",
+      "sentence": "He arrived in an ostentatious gold car that filled the narrow street.",
+      "sources": [
+        "reported"
+      ]
+    },
+    {
+      "word": "outmoded",
+      "pos": "adjective",
+      "meaning": "no longer in fashion or use",
+      "sentence": "The factory still ran on outmoded machines from its grandfather's day.",
+      "sources": [
+        "reported"
+      ]
+    },
+    {
+      "word": "overtly",
+      "pos": "adverb",
+      "meaning": "openly; not secretly",
+      "sentence": "The play never overtly criticizes the king, but its message was clear to audiences.",
+      "sources": [
+        "cb"
+      ]
+    },
+    {
+      "word": "paradigm",
+      "pos": "noun",
+      "meaning": "a standard way of thinking about something",
+      "sentence": "The discovery overturned the old paradigm and gave biology a new starting point.",
+      "sources": [
+        "reported"
+      ]
+    },
+    {
+      "word": "paradoxically",
+      "pos": "adverb",
+      "meaning": "in a way that seems contradictory",
+      "sentence": "Paradoxically, the larger dam reduced the water available downstream.",
+      "sources": [
+        "reported"
+      ]
+    },
+    {
+      "word": "parameters",
+      "pos": "noun",
+      "meaning": "limits or conditions that define something",
+      "sentence": "The researchers adjusted the model's parameters to match the observed rainfall.",
+      "sources": [
+        "reported"
+      ]
+    },
+    {
+      "word": "parasocial",
+      "pos": "adjective",
+      "meaning": "one-sided, as with a public figure",
+      "sentence": "The study examined parasocial bonds that viewers form with long-running podcast hosts.",
+      "sources": [
+        "reported"
+      ]
+    },
+    {
+      "word": "pathological",
+      "pos": "adjective",
+      "meaning": "caused by disease; extreme and unhealthy",
+      "sentence": "Tissue samples showed no pathological changes, so the doctors ruled out infection.",
+      "sources": [
+        "reported"
+      ]
+    },
+    {
+      "word": "paucity",
+      "pos": "noun",
+      "meaning": "a scarcity; too little of something",
+      "sentence": "A paucity of fossils from the period makes its climate hard to reconstruct.",
+      "sources": [
+        "cb"
+      ]
+    },
+    {
+      "word": "perfunctory",
+      "pos": "adjective",
+      "meaning": "done with little care, as a formality",
+      "sentence": "The inspection was perfunctory, and serious cracks in the wall went unreported.",
+      "sources": [
+        "reported"
+      ]
+    },
+    {
+      "word": "peripheral",
+      "pos": "adjective",
+      "meaning": "at the edge; of minor importance",
+      "sentence": "The author treats the war as peripheral, focusing instead on family life.",
+      "sources": [
+        "cb"
+      ]
+    },
+    {
+      "word": "pernicious",
+      "pos": "adjective",
+      "meaning": "harmful in a slow, hidden way",
+      "sentence": "The pernicious mold spread behind the walls for years before anyone fell ill.",
+      "sources": [
+        "reported"
+      ]
+    },
+    {
+      "word": "perpetual",
+      "pos": "adjective",
+      "meaning": "never ending; constant",
+      "sentence": "The cave's perpetual darkness has shaped animals that have no eyes at all.",
+      "sources": [
+        "cb"
+      ]
+    },
+    {
+      "word": "pertinent",
+      "pos": "adjective",
+      "meaning": "directly relevant",
+      "sentence": "The lawyer asked only questions pertinent to the contract in dispute.",
+      "sources": [
+        "reported"
+      ]
+    },
+    {
+      "word": "perturbation",
+      "pos": "noun",
+      "meaning": "a disturbance of the normal state",
+      "sentence": "Astronomers found the planet by tracing a tiny perturbation in its neighbor's orbit.",
+      "sources": [
+        "reported"
+      ]
+    },
+    {
+      "word": "pervade",
+      "pos": "verb",
+      "meaning": "to spread through every part of",
+      "sentence": "A sense of loss pervades the novel from its first line to its last.",
+      "sources": [
+        "reported"
+      ],
+      "forms": [
+        "pervades"
+      ]
+    },
+    {
+      "word": "placid",
+      "pos": "adjective",
+      "meaning": "not easily upset or disturbed",
+      "sentence": "The placid horse did not flinch when fireworks went off nearby.",
+      "sources": [
+        "reported"
+      ]
+    },
+    {
+      "word": "polity",
+      "pos": "noun",
+      "meaning": "a society with its own government",
+      "sentence": "The league joined several cities into one polity with shared laws.",
+      "sources": [
+        "reported"
+      ]
+    },
+    {
+      "word": "porosity",
+      "pos": "noun",
+      "meaning": "how full of tiny holes something is",
+      "sentence": "Because of the rock's porosity, rainwater sinks straight through it.",
+      "sources": [
+        "reported"
+      ]
+    },
+    {
+      "word": "portend",
+      "pos": "verb",
+      "meaning": "to be a sign of something to come",
+      "sentence": "A sharp drop in bee populations may portend wider problems for crops.",
+      "sources": [
+        "reported"
+      ]
+    },
+    {
+      "word": "pragmatic",
+      "pos": "adjective",
+      "meaning": "practical; focused on what works",
+      "sentence": "Rather than wait for a perfect solution, the council took a pragmatic approach and repaired the old bridge.",
+      "sources": [
+        "cb",
+        "reported"
+      ]
+    },
+    {
+      "word": "precariousness",
+      "pos": "noun",
+      "meaning": "instability; risk of collapse",
+      "sentence": "The precariousness of the cliff dwellings is surprising, given that they stood for eight centuries.",
+      "sources": [
+        "cb"
+      ]
+    },
+    {
+      "word": "precede",
+      "pos": "verb",
+      "meaning": "to come before",
+      "sentence": "A faint tremor often precedes the eruption by several hours.",
+      "sources": [
+        "reported"
+      ],
+      "forms": [
+        "precedes"
+      ]
+    },
+    {
+      "word": "precipitate",
+      "pos": "verb / noun",
+      "meaning": "to cause suddenly; a solid formed in a solution",
+      "sentence": "The sudden price rise helped precipitate protests across the region.",
+      "sources": [
+        "reported"
+      ]
+    },
+    {
+      "word": "precipitation",
+      "pos": "noun",
+      "meaning": "rain, snow, sleet or hail",
+      "sentence": "The desert receives less than ten centimeters of precipitation a year.",
+      "sources": [
+        "reported"
+      ]
+    },
+    {
+      "word": "preclude",
+      "pos": "verb",
+      "meaning": "to prevent; to make impossible",
+      "forms": [
+        "precluding"
+      ],
+      "sentence": "The fragile condition of the scroll precludes unrolling it by hand.",
+      "sources": [
+        "cb",
+        "reported"
+      ]
+    },
+    {
+      "word": "precursor",
+      "pos": "noun",
+      "meaning": "something that comes before and leads to another",
+      "forms": [
+        "precursors"
+      ],
+      "sentence": "Early calculating machines were precursors of the modern computer.",
+      "sources": [
+        "cb"
+      ]
+    },
+    {
+      "word": "preempt",
+      "pos": "verb",
+      "meaning": "to act before others can",
+      "sentence": "The company cut its prices to preempt a move by its rival.",
+      "sources": [
+        "reported"
+      ]
+    },
+    {
+      "word": "prefigure",
+      "pos": "verb",
+      "meaning": "to hint at or foreshadow",
+      "forms": [
+        "prefiguring"
+      ],
+      "sentence": "The opening scene's storm prefigures the conflict that will split the family.",
+      "sources": [
+        "cb"
+      ],
+      "listSaid": "Suggest"
+    },
+    {
+      "word": "prelude",
+      "pos": "noun",
+      "meaning": "something that introduces a larger event",
+      "sentence": "The skirmish was only a prelude to the great battle that followed.",
+      "sources": [
+        "reported"
+      ]
+    },
+    {
+      "word": "premeditated",
+      "pos": "adjective",
+      "meaning": "planned in advance",
+      "sentence": "The detective argued the theft was premeditated, not a crime of opportunity.",
+      "sources": [
+        "cb"
+      ]
+    },
+    {
+      "word": "presage",
+      "pos": "verb",
+      "meaning": "to be an early sign of",
+      "sentence": "A sudden drop in air pressure often presages a storm.",
+      "sources": [
+        "reported"
+      ],
+      "forms": [
+        "presages"
+      ]
+    },
+    {
+      "word": "prescient",
+      "pos": "adjective",
+      "meaning": "seeming to know the future",
+      "sentence": "Her prescient 1970s essay predicted the rise of personal computers.",
+      "sources": [
+        "reported"
+      ]
+    },
+    {
+      "word": "pretense",
+      "pos": "noun",
+      "meaning": "a false appearance or claim",
+      "sentence": "The spy entered the city under the pretense of being a merchant.",
+      "sources": [
+        "reported"
+      ]
+    },
+    {
+      "word": "prevail",
+      "pos": "verb",
+      "meaning": "to win; to be widespread",
+      "sentence": "Despite strong opposition, the reformers' view eventually prevailed.",
+      "sources": [
+        "cb",
+        "reported"
+      ]
+    },
+    {
+      "word": "prevalent",
+      "pos": "adjective",
+      "meaning": "common in a place or time",
+      "sentence": "The accent is most prevalent in the fishing towns along the coast.",
+      "sources": [
+        "reported"
+      ]
+    },
+    {
+      "word": "primacy",
+      "pos": "noun",
+      "meaning": "the state of being most important",
+      "sentence": "The chef insists on the primacy of fresh food over clever technique.",
+      "sources": [
+        "reported"
+      ]
+    },
+    {
+      "word": "proclaim",
+      "pos": "verb",
+      "meaning": "to announce publicly or officially",
+      "forms": [
+        "proclaims"
+      ],
+      "sentence": "The banner proclaims the town the birthplace of the region's first newspaper.",
+      "sources": [
+        "cb"
+      ]
+    },
+    {
+      "word": "proclivity",
+      "pos": "noun",
+      "meaning": "a natural tendency",
+      "sentence": "The crow's proclivity for collecting shiny objects has been documented for centuries.",
+      "sources": [
+        "reported"
+      ]
+    },
+    {
+      "word": "proficient",
+      "pos": "adjective",
+      "meaning": "skilled; competent",
+      "sentence": "By age twelve, the apprentice was proficient in three printing techniques.",
+      "sources": [
+        "cb"
+      ]
+    },
+    {
+      "word": "profound",
+      "pos": "adjective",
+      "meaning": "very deep or far-reaching",
+      "sentence": "The printing press had a profound effect on literacy across Europe.",
+      "sources": [
+        "cb"
+      ]
+    },
+    {
+      "word": "profusion",
+      "pos": "noun",
+      "meaning": "a large, abundant amount",
+      "sentence": "After the rains, the desert bursts into a profusion of wildflowers.",
+      "sources": [
+        "cb",
+        "reported"
+      ]
+    },
+    {
+      "word": "prohibitive",
+      "pos": "adjective",
+      "meaning": "so high in cost that it prevents something",
+      "sentence": "The prohibitive price of glass meant that most homes had only one small window.",
+      "sources": [
+        "prep"
+      ]
+    },
+    {
+      "word": "proliferate",
+      "pos": "verb",
+      "meaning": "to increase quickly in number",
+      "sentence": "Coffee shops proliferated until there was one on every corner.",
+      "sources": [
+        "reported"
+      ],
+      "forms": [
+        "proliferated"
+      ]
+    },
+    {
+      "word": "prominent",
+      "pos": "adjective",
+      "meaning": "important, famous or easy to see",
+      "sentence": "The prominent physicist used her fame to push for science education.",
+      "sources": [
+        "cb"
+      ]
+    },
+    {
+      "word": "promulgate",
+      "pos": "verb",
+      "meaning": "to make a law or idea widely known",
+      "sentence": "The new rules were promulgated by posters in every market square.",
+      "sources": [
+        "reported"
+      ],
+      "forms": [
+        "promulgated"
+      ]
+    },
+    {
+      "word": "propagate",
+      "pos": "verb",
+      "meaning": "to spread; to produce more plants",
+      "sentence": "The gardener propagates roses from small cuttings kept in damp sand.",
+      "sources": [
+        "reported"
+      ],
+      "forms": [
+        "propagates"
+      ]
+    },
+    {
+      "word": "proponent",
+      "pos": "noun",
+      "meaning": "a supporter of an idea",
+      "sentence": "A leading proponent of the theory, she spent decades gathering evidence for it.",
+      "sources": [
+        "cb",
+        "reported"
+      ]
+    },
+    {
+      "word": "protracted",
+      "pos": "adjective",
+      "meaning": "lasting longer than expected",
+      "sentence": "A protracted legal battle delayed the museum's opening by five years.",
+      "sources": [
+        "cb",
+        "reported"
+      ]
+    },
+    {
+      "word": "provoke",
+      "pos": "verb",
+      "meaning": "to cause a reaction",
+      "forms": [
+        "provokes"
+      ],
+      "sentence": "The artist's work often provokes debate about what counts as art.",
+      "sources": [
+        "cb",
+        "reported"
+      ]
+    },
+    {
+      "word": "proxy",
+      "pos": "noun",
+      "meaning": "something that stands in for another",
+      "sentence": "Tree-ring width serves as a proxy for rainfall in years before records were kept.",
+      "sources": [
+        "reported"
+      ]
+    },
+    {
+      "word": "prudently",
+      "pos": "adverb",
+      "meaning": "wisely and cautiously",
+      "sentence": "The town prudently saved part of each year's budget for flood repairs.",
+      "sources": [
+        "cb"
+      ]
+    },
+    {
+      "word": "quarrel",
+      "pos": "noun / verb",
+      "meaning": "an argument; to argue",
+      "sentence": "The scholars' quarrel over the manuscript's date lasted for decades.",
+      "sources": [
+        "cb"
+      ]
+    },
+    {
+      "word": "quintessential",
+      "pos": "adjective",
+      "meaning": "being the most perfect example",
+      "sentence": "With its white fence and red barn, it is the quintessential country farm.",
+      "sources": [
+        "reported"
+      ]
+    },
+    {
+      "word": "quotidian",
+      "pos": "adjective",
+      "meaning": "ordinary; happening every day",
+      "sentence": "The poet finds wonder in quotidian tasks such as washing cups.",
+      "sources": [
+        "reported"
+      ]
+    },
+    {
+      "word": "realize",
+      "pos": "verb",
+      "meaning": "to make real; to achieve",
+      "sentence": "At seventy, she finally realized her dream of sailing around the world.",
+      "sources": [
+        "reported"
+      ],
+      "forms": [
+        "realized"
+      ]
+    },
+    {
+      "word": "rebellion",
+      "pos": "noun",
+      "meaning": "open resistance to authority",
+      "sentence": "The young poets' rebellion against strict forms reshaped the literature of the era.",
+      "sources": [
+        "cb"
+      ],
+      "listSaid": "Revolt or disgust against anything"
+    },
+    {
+      "word": "rebut",
+      "pos": "verb",
+      "meaning": "to argue that a claim is false",
+      "forms": [
+        "rebuts"
+      ],
+      "sentence": "In her reply, the author rebuts each of the critic's three objections.",
+      "sources": [
+        "cb"
+      ]
+    },
+    {
+      "word": "recalcitrant",
+      "pos": "adjective",
+      "meaning": "stubbornly uncooperative",
+      "sentence": "Even the most recalcitrant board members eventually approved the plan.",
+      "sources": [
+        "cb"
+      ]
+    },
+    {
+      "word": "recant",
+      "pos": "verb",
+      "meaning": "to publicly take back a belief or statement",
+      "forms": [
+        "recants"
+      ],
+      "sentence": "The witness later recanted his testimony, saying he had been mistaken.",
+      "sources": [
+        "cb"
+      ],
+      "listSaid": "When someone doesn't believe in something anymore"
+    },
+    {
+      "word": "recapitulate",
+      "pos": "verb",
+      "meaning": "to go over the main points again",
+      "sentence": "The final paragraph recapitulates the argument in three short sentences.",
+      "sources": [
+        "reported"
+      ],
+      "forms": [
+        "recapitulates"
+      ]
+    },
+    {
+      "word": "reciprocity",
+      "pos": "noun",
+      "meaning": "giving and receiving equally in return",
+      "sentence": "The treaty relied on reciprocity: each port would lower its fees only if the other did.",
+      "sources": [
+        "reported"
+      ]
+    },
+    {
+      "word": "reconcile",
+      "pos": "verb",
+      "meaning": "to make two things agree",
+      "sentence": "The historian tried to reconcile the two very different accounts of the battle.",
+      "sources": [
+        "reported"
+      ]
+    },
+    {
+      "word": "rectify",
+      "pos": "verb",
+      "meaning": "to correct; to put right",
+      "sentence": "The museum rectified the label after a visitor pointed out the wrong date.",
+      "sources": [
+        "prep",
+        "reported"
+      ],
+      "forms": [
+        "rectified"
+      ]
+    },
+    {
+      "word": "redressing",
+      "pos": "verb",
+      "meaning": "setting right a wrong",
+      "sentence": "The new law is aimed at redressing decades of unequal school funding.",
+      "sources": [
+        "cb"
+      ]
+    },
+    {
+      "word": "redundant",
+      "pos": "adjective",
+      "meaning": "unnecessary because it repeats or duplicates",
+      "sentence": "The editor removed the redundant second paragraph, which restated the first.",
+      "sources": [
+        "cb",
+        "reported"
+      ],
+      "listSaid": "No longer useful; something that is obsolete now"
+    },
+    {
+      "word": "refashion",
+      "pos": "verb",
+      "meaning": "to make into a new form",
+      "sentence": "The artist refashioned old fishing nets into a huge hanging sculpture.",
+      "sources": [
+        "reported"
+      ],
+      "forms": [
+        "refashioned"
+      ]
+    },
+    {
+      "word": "refurbish",
+      "pos": "verb",
+      "meaning": "to renovate; to make like new",
+      "sentence": "The city chose to refurbish the old train station rather than demolish it.",
+      "sources": [
+        "reported"
+      ]
+    },
+    {
+      "word": "refute",
+      "pos": "verb",
+      "meaning": "to prove wrong",
+      "sentence": "New measurements refuted the long-held belief that the lake had never dried up.",
+      "sources": [
+        "cb",
+        "reported"
+      ]
+    },
+    {
+      "word": "regale",
+      "pos": "verb",
+      "meaning": "to entertain with stories",
+      "sentence": "Every night, the captain regaled the children with tales of pirates.",
+      "sources": [
+        "reported"
+      ],
+      "forms": [
+        "regaled"
+      ]
+    },
+    {
+      "word": "regulate",
+      "pos": "verb",
+      "meaning": "to control or adjust",
+      "sentence": "Sweat glands help regulate body temperature during exercise.",
+      "sources": [
+        "cb"
+      ]
+    },
+    {
+      "word": "rehabilitate",
+      "pos": "verb",
+      "meaning": "to bring back to health or good use",
+      "sentence": "The center rehabilitates injured owls and returns them to the forest.",
+      "sources": [
+        "reported"
+      ],
+      "forms": [
+        "rehabilitates"
+      ]
+    },
+    {
+      "word": "renounce",
+      "pos": "verb",
+      "meaning": "to give up formally",
+      "sentence": "The prince renounced his title and became a teacher.",
+      "sources": [
+        "reported"
+      ],
+      "forms": [
+        "renounced"
+      ]
+    },
+    {
+      "word": "renunciation",
+      "pos": "noun",
+      "meaning": "formally giving up or rejecting something",
+      "sentence": "The prince's renunciation of the throne surprised the entire court.",
+      "sources": [
+        "cb"
+      ]
+    },
+    {
+      "word": "repertory",
+      "pos": "noun",
+      "meaning": "a stock of works ready to perform",
+      "sentence": "The company keeps twelve plays in its repertory and stages a new one each week.",
+      "sources": [
+        "reported"
+      ]
+    },
+    {
+      "word": "replenish",
+      "pos": "verb",
+      "meaning": "to fill up again",
+      "forms": [
+        "replenishes"
+      ],
+      "sentence": "Spring snowmelt replenishes the aquifer that the valley's farms depend on.",
+      "sources": [
+        "cb"
+      ]
+    },
+    {
+      "word": "replicable",
+      "pos": "adjective",
+      "meaning": "able to be repeated or copied",
+      "sentence": "The result drew attention only after three other labs showed that it was replicable.",
+      "sources": [
+        "reported"
+      ]
+    },
+    {
+      "word": "repressed",
+      "pos": "adjective",
+      "meaning": "held back; kept under control",
+      "sentence": "The narrator's repressed anger surfaces only in the final chapter.",
+      "sources": [
+        "cb"
+      ]
+    },
+    {
+      "word": "reprieve",
+      "pos": "noun",
+      "meaning": "a short relief from something bad",
+      "sentence": "A day of rain gave the farmers a brief reprieve from the drought.",
+      "sources": [
+        "reported"
+      ]
+    },
+    {
+      "word": "reprimand",
+      "pos": "verb",
+      "meaning": "to scold officially",
+      "sentence": "The captain reprimanded the guard for falling asleep on duty.",
+      "sources": [
+        "reported"
+      ],
+      "forms": [
+        "reprimanded"
+      ]
+    },
+    {
+      "word": "reprisal",
+      "pos": "noun",
+      "meaning": "an act done in revenge",
+      "sentence": "The workers feared reprisal if they spoke openly about the accident.",
+      "sources": [
+        "reported"
+      ]
+    },
+    {
+      "word": "repudiate",
+      "pos": "verb",
+      "meaning": "to reject as untrue or unacceptable",
+      "forms": [
+        "repudiates"
+      ],
+      "sentence": "In his later writings, the philosopher repudiates the views of his youth.",
+      "sources": [
+        "cb"
+      ]
+    },
+    {
+      "word": "rescind",
+      "pos": "verb",
+      "meaning": "to officially cancel or withdraw",
+      "sentence": "The board rescinded the rule after students showed it was unfair.",
+      "sources": [
+        "reported"
+      ]
+    },
+    {
+      "word": "resilient",
+      "pos": "adjective",
+      "meaning": "able to recover quickly",
+      "sentence": "Mangrove forests are resilient, regrowing quickly after storms.",
+      "sources": [
+        "cb",
+        "reported"
+      ],
+      "listSaid": "Strong/Tough"
+    },
+    {
+      "word": "resolute",
+      "pos": "adjective",
+      "meaning": "firmly determined",
+      "sentence": "Despite repeated failures, the inventor remained resolute.",
+      "sources": [
+        "reported"
+      ]
+    },
+    {
+      "word": "restitution",
+      "pos": "noun",
+      "meaning": "payment for harm or loss",
+      "sentence": "The thief was ordered to pay restitution to the shop owner.",
+      "sources": [
+        "reported"
+      ]
+    },
+    {
+      "word": "resurgence",
+      "pos": "noun",
+      "meaning": "a return after a decline",
+      "sentence": "The 1990s saw a resurgence of interest in handmade pottery.",
+      "sources": [
+        "reported"
+      ]
+    },
+    {
+      "word": "retaliate",
+      "pos": "verb",
+      "meaning": "to strike back after being harmed",
+      "forms": [
+        "retaliates"
+      ],
+      "sentence": "When attacked, the ant colony retaliates by releasing an alarm chemical.",
+      "sources": [
+        "cb"
+      ]
+    },
+    {
+      "word": "reticence",
+      "pos": "noun",
+      "meaning": "unwillingness to speak freely",
+      "sentence": "His reticence about the war worried his family, who longed to hear the story.",
+      "sources": [
+        "reported"
+      ]
+    },
+    {
+      "word": "retrospect",
+      "pos": "noun",
+      "meaning": "looking back on the past",
+      "sentence": "In retrospect, the early warning signs of the collapse seem obvious.",
+      "sources": [
+        "reported"
+      ]
+    },
+    {
+      "word": "revitalize",
+      "pos": "verb",
+      "meaning": "to give new life to",
+      "sentence": "The night market revitalized a street that had been empty for years.",
+      "sources": [
+        "reported"
+      ],
+      "forms": [
+        "revitalized"
+      ]
+    },
+    {
+      "word": "rigor",
+      "pos": "noun",
+      "meaning": "great thoroughness and care",
+      "sentence": "The study was praised for its rigor, including checks on every measurement.",
+      "sources": [
+        "reported"
+      ]
+    },
+    {
+      "word": "rousing",
+      "pos": "adjective",
+      "meaning": "exciting; stirring",
+      "sentence": "The governor's rousing speech drew thousands of volunteers.",
+      "sources": [
+        "cb"
+      ]
+    },
+    {
+      "word": "rudimentary",
+      "pos": "adjective",
+      "meaning": "basic; at an early stage",
+      "sentence": "Even rudimentary tools found at the site show the settlers' skill with stone.",
+      "sources": [
+        "cb",
+        "reported"
+      ]
+    },
+    {
+      "word": "sagacity",
+      "pos": "noun",
+      "meaning": "wisdom; sound judgment",
+      "sentence": "The elder's sagacity made her the village's trusted mediator.",
+      "sources": [
+        "reported"
+      ]
+    },
+    {
+      "word": "salvage",
+      "pos": "verb",
+      "meaning": "to rescue something from loss",
+      "sentence": "Divers managed to salvage the ship's bell and several navigation tools.",
+      "sources": [
+        "reported"
+      ]
+    },
+    {
+      "word": "sanguine",
+      "pos": "adjective",
+      "meaning": "optimistic, often in a hard situation",
+      "sentence": "The scientists were sanguine about the coral's recovery, despite the recent bleaching.",
+      "sources": [
+        "cb"
+      ]
+    },
+    {
+      "word": "scrutinize",
+      "pos": "verb",
+      "meaning": "to examine closely",
+      "forms": [
+        "scrutinized"
+      ],
+      "sentence": "Every claim in the article was scrutinized by two fact-checkers.",
+      "sources": [
+        "cb",
+        "reported"
+      ]
+    },
+    {
+      "word": "sentimental",
+      "pos": "adjective",
+      "meaning": "full of tender or nostalgic feeling",
+      "sentence": "He kept the broken watch for sentimental reasons; it had been his grandfather's.",
+      "sources": [
+        "reported"
+      ]
+    },
+    {
+      "word": "simulation",
+      "pos": "noun",
+      "meaning": "an imitation of a real process",
+      "sentence": "A computer simulation showed how the fire might spread under different winds.",
+      "sources": [
+        "reported"
+      ]
+    },
+    {
+      "word": "skeptical",
+      "pos": "adjective",
+      "meaning": "doubting that something is true",
+      "sentence": "Skeptical of the miracle cure, the doctor asked to see the evidence.",
+      "sources": [
+        "reported"
+      ]
+    },
+    {
+      "word": "sophist",
+      "pos": "noun",
+      "meaning": "a person who argues cleverly but falsely",
+      "sentence": "Plato describes the sophist as someone who cares more for winning than for truth.",
+      "sources": [
+        "reported"
+      ]
+    },
+    {
+      "word": "spectacle",
+      "pos": "noun",
+      "meaning": "a striking public show or sight",
+      "sentence": "The eclipse was a spectacle that drew thousands to the hilltop.",
+      "sources": [
+        "reported"
+      ]
+    },
+    {
+      "word": "sporadic",
+      "pos": "adjective",
+      "meaning": "happening only now and then",
+      "sentence": "After weeks of sporadic showers, steady rain finally came.",
+      "sources": [
+        "reported"
+      ]
+    },
+    {
+      "word": "spurious",
+      "pos": "adjective",
+      "meaning": "false; not genuine",
+      "sentence": "The correlation proved spurious once the researchers accounted for age.",
+      "sources": [
+        "cb",
+        "reported"
+      ]
+    },
+    {
+      "word": "stingy",
+      "pos": "adjective",
+      "meaning": "unwilling to give or spend",
+      "sentence": "The stingy landlord refused to replace even a broken lightbulb.",
+      "sources": [
+        "reported"
+      ]
+    },
+    {
+      "word": "stipulate",
+      "pos": "verb",
+      "meaning": "to state as a requirement",
+      "sentence": "The contract stipulates that the murals must be repainted every ten years.",
+      "sources": [
+        "reported"
+      ],
+      "forms": [
+        "stipulates"
+      ]
+    },
+    {
+      "word": "strenuously",
+      "pos": "adverb",
+      "meaning": "with great energy or force",
+      "sentence": "The author strenuously objected to the changes made to her manuscript.",
+      "sources": [
+        "cb"
+      ]
+    },
+    {
+      "word": "stymie",
+      "pos": "verb",
+      "meaning": "to block or greatly hinder",
+      "sentence": "A lack of funding stymied the project for nearly a decade.",
+      "sources": [
+        "cb"
+      ]
+    },
+    {
+      "word": "subdued",
+      "pos": "adjective",
+      "meaning": "quiet; less bright or lively",
+      "sentence": "After the loss, the mood on the team bus was subdued.",
+      "sources": [
+        "reported"
+      ]
+    },
+    {
+      "word": "subjugate",
+      "pos": "verb",
+      "meaning": "to conquer and control",
+      "sentence": "The empire subjugated its neighbors and made them pay a yearly tax.",
+      "sources": [
+        "reported"
+      ],
+      "forms": [
+        "subjugated"
+      ]
+    },
+    {
+      "word": "subordinate",
+      "pos": "adjective",
+      "meaning": "lower in rank or importance",
+      "sentence": "In this ballet, the music is subordinate to the dance.",
+      "sources": [
+        "reported"
+      ]
+    },
+    {
+      "word": "substantiate",
+      "pos": "verb",
+      "meaning": "to support with evidence",
+      "forms": [
+        "substantiating"
+      ],
+      "sentence": "The explorer's claims were never substantiated by later expeditions.",
+      "sources": [
+        "cb",
+        "reported"
+      ]
+    },
+    {
+      "word": "subsume",
+      "pos": "verb",
+      "meaning": "to include within something larger",
+      "sentence": "Many local dialects were gradually subsumed into the national language.",
+      "sources": [
+        "cb"
+      ]
+    },
+    {
+      "word": "subtle",
+      "pos": "adjective",
+      "meaning": "not obvious; delicate",
+      "sentence": "The painter used subtle shifts in color to suggest movement in the water.",
+      "sources": [
+        "reported"
+      ]
+    },
+    {
+      "word": "subversive",
+      "pos": "adjective",
+      "meaning": "trying to undermine authority",
+      "sentence": "Officials banned the pamphlet as subversive, which only made it more popular.",
+      "sources": [
+        "cb",
+        "reported"
+      ],
+      "listSaid": "Disruptive"
+    },
+    {
+      "word": "succumb",
+      "pos": "verb",
+      "meaning": "to give in; to fail to resist",
+      "sentence": "Weakened trees are more likely to succumb to beetle infestations.",
+      "sources": [
+        "cb"
+      ]
+    },
+    {
+      "word": "superficial",
+      "pos": "adjective",
+      "meaning": "on the surface only; shallow",
+      "sentence": "The two languages share superficial similarities but have very different grammar.",
+      "sources": [
+        "cb",
+        "reported"
+      ]
+    },
+    {
+      "word": "superfluous",
+      "pos": "adjective",
+      "meaning": "more than is needed; unnecessary",
+      "sentence": "The designer removed every superfluous button until only two remained.",
+      "sources": [
+        "prep"
+      ]
+    },
+    {
+      "word": "supersede",
+      "pos": "verb",
+      "meaning": "to replace something older",
+      "forms": [
+        "superseded"
+      ],
+      "sentence": "The telegraph was soon superseded by the telephone.",
+      "sources": [
+        "cb",
+        "reported"
+      ],
+      "listSaid": "Surpassed or exceeded by something else"
+    },
+    {
+      "word": "supplant",
+      "pos": "verb",
+      "meaning": "to take the place of",
+      "sentence": "Digital sensors had largely supplanted film by the end of the decade.",
+      "sources": [
+        "reported"
+      ],
+      "forms": [
+        "supplanted"
+      ]
+    },
+    {
+      "word": "supplement",
+      "pos": "noun / verb",
+      "meaning": "something added; to add to",
+      "forms": [
+        "supplemental"
+      ],
+      "sentence": "Farmers supplement their income by selling honey from hives on their land.",
+      "sources": [
+        "cb",
+        "reported"
+      ]
+    },
+    {
+      "word": "supposition",
+      "pos": "noun",
+      "meaning": "an assumption not yet proven",
+      "sentence": "The supposition that the tomb was looted turned out to be wrong.",
+      "sources": [
+        "cb"
+      ]
+    },
+    {
+      "word": "surmise",
+      "pos": "verb",
+      "meaning": "to guess without firm evidence",
+      "sentence": "From the worn steps, archaeologists surmise the building was heavily used.",
+      "sources": [
+        "cb"
+      ]
+    },
+    {
+      "word": "surrogate",
+      "pos": "noun",
+      "meaning": "a person or thing acting for another",
+      "sentence": "The older sister became a surrogate for their absent mother.",
+      "sources": [
+        "reported"
+      ]
+    },
+    {
+      "word": "synopsis",
+      "pos": "noun",
+      "meaning": "a brief summary",
+      "sentence": "The program includes a synopsis of each act for audience members.",
+      "sources": [
+        "cb",
+        "reported"
+      ]
+    },
+    {
+      "word": "synthesis",
+      "pos": "noun",
+      "meaning": "combining parts into a new whole",
+      "sentence": "Her theory is a synthesis of ideas from biology and economics.",
+      "sources": [
+        "reported"
+      ]
+    },
+    {
+      "word": "tangential",
+      "pos": "adjective",
+      "meaning": "only slightly connected to the topic",
+      "sentence": "The lecture kept wandering to tangential stories about the speaker's cat.",
+      "sources": [
+        "reported"
+      ]
+    },
+    {
+      "word": "tantamount",
+      "pos": "adjective",
+      "meaning": "equal in effect to",
+      "sentence": "To the general, retreat was tantamount to surrender.",
+      "sources": [
+        "reported"
+      ]
+    },
+    {
+      "word": "tedious",
+      "pos": "adjective",
+      "meaning": "long, slow and boring",
+      "sentence": "Counting seeds by hand was tedious, so the team built an automated sorter.",
+      "sources": [
+        "cb"
+      ]
+    },
+    {
+      "word": "temper",
+      "pos": "verb",
+      "meaning": "to make less extreme",
+      "sentence": "She tempered her criticism with a few words of praise.",
+      "sources": [
+        "reported"
+      ],
+      "forms": [
+        "tempered"
+      ]
+    },
+    {
+      "word": "temperament",
+      "pos": "noun",
+      "meaning": "a person's or animal's usual nature",
+      "sentence": "The breed is loved for its gentle temperament and patience with children.",
+      "sources": [
+        "reported"
+      ]
+    },
+    {
+      "word": "tentative",
+      "pos": "adjective",
+      "meaning": "not certain or final",
+      "sentence": "The researchers reached a tentative conclusion pending further tests.",
+      "sources": [
+        "cb",
+        "reported"
+      ]
+    },
+    {
+      "word": "tenuous",
+      "pos": "adjective",
+      "meaning": "weak; easily broken",
+      "sentence": "The link between the two findings was tenuous, so the researchers called for a larger study.",
+      "sources": [
+        "cb"
+      ],
+      "listSaid": "Lacking something"
+    },
+    {
+      "word": "testament",
+      "pos": "noun",
+      "meaning": "clear proof of something",
+      "sentence": "The bridge, still in use, is a testament to the skill of its builders.",
+      "sources": [
+        "reported"
+      ]
+    },
+    {
+      "word": "thwart",
+      "pos": "verb",
+      "meaning": "to prevent someone from succeeding",
+      "sentence": "Thick fog thwarted the first attempt to photograph the eclipse.",
+      "sources": [
+        "reported"
+      ]
+    },
+    {
+      "word": "torpor",
+      "pos": "noun",
+      "meaning": "a state of sleepy inactivity",
+      "sentence": "In winter, the bats fall into a torpor and barely breathe.",
+      "sources": [
+        "reported"
+      ]
+    },
+    {
+      "word": "tranquil",
+      "pos": "adjective",
+      "meaning": "calm and peaceful",
+      "sentence": "The painting's tranquil lake gives no hint of the storm that struck later that year.",
+      "sources": [
+        "reported"
+      ]
+    },
+    {
+      "word": "transcend",
+      "pos": "verb",
+      "meaning": "to go beyond the limits of",
+      "sentence": "The song's appeal transcends language; people everywhere hum it.",
+      "sources": [
+        "reported"
+      ],
+      "forms": [
+        "transcends"
+      ]
+    },
+    {
+      "word": "transience",
+      "pos": "noun",
+      "meaning": "the state of lasting only briefly",
+      "sentence": "Cherry blossoms remind viewers of the transience of beauty.",
+      "sources": [
+        "reported"
+      ]
+    },
+    {
+      "word": "transpose",
+      "pos": "verb",
+      "meaning": "to switch the order or position of",
+      "forms": [
+        "transposed"
+      ],
+      "sentence": "A clerk transposed two digits, and the error went unnoticed for years.",
+      "sources": [
+        "cb",
+        "reported"
+      ]
+    },
+    {
+      "word": "typify",
+      "pos": "verb",
+      "meaning": "to be a clear example of",
+      "sentence": "Narrow lanes and blue doors typify the towns along this coast.",
+      "sources": [
+        "reported"
+      ]
+    },
+    {
+      "word": "ubiquitous",
+      "pos": "adjective",
+      "meaning": "found everywhere",
+      "forms": [
+        "ubiquity"
+      ],
+      "sentence": "Plastic particles are now ubiquitous, found even in remote mountain snow.",
+      "sources": [
+        "cb",
+        "reported"
+      ]
+    },
+    {
+      "word": "unassailable",
+      "pos": "adjective",
+      "meaning": "impossible to attack or argue against",
+      "sentence": "With fingerprints and film, the case against him was unassailable.",
+      "sources": [
+        "reported"
+      ]
+    },
+    {
+      "word": "unattainable",
+      "pos": "adjective",
+      "meaning": "impossible to reach or achieve",
+      "sentence": "A speed once thought unattainable is now routine for commuter trains.",
+      "sources": [
+        "prep"
+      ]
+    },
+    {
+      "word": "uncharacteristic",
+      "pos": "adjective",
+      "meaning": "not typical of someone or something",
+      "sentence": "The harsh review was uncharacteristic of the usually generous critic.",
+      "sources": [
+        "reported"
+      ]
+    },
+    {
+      "word": "undermine",
+      "pos": "verb",
+      "meaning": "to weaken little by little",
+      "sentence": "Constant small errors undermined readers' trust in the paper.",
+      "sources": [
+        "reported"
+      ],
+      "forms": [
+        "undermined"
+      ]
+    },
+    {
+      "word": "unequivocal",
+      "pos": "adjective",
+      "meaning": "completely clear; leaving no doubt",
+      "sentence": "The results gave unequivocal support for the new treatment.",
+      "sources": [
+        "reported"
+      ]
+    },
+    {
+      "word": "unnerve",
+      "pos": "verb",
+      "meaning": "to make nervous or lose courage",
+      "sentence": "The silence of the empty school unnerved the night guard.",
+      "sources": [
+        "reported"
+      ],
+      "forms": [
+        "unnerved"
+      ]
+    },
+    {
+      "word": "unobtrusive",
+      "pos": "adjective",
+      "meaning": "not drawing attention",
+      "sentence": "The new cameras are unobtrusive enough that the birds ignore them.",
+      "sources": [
+        "cb",
+        "reported"
+      ]
+    },
+    {
+      "word": "unprecedented",
+      "pos": "adjective",
+      "meaning": "never having happened before",
+      "sentence": "The storm brought unprecedented rain, more than in any year on record.",
+      "sources": [
+        "reported"
+      ]
+    },
+    {
+      "word": "unpretentious",
+      "pos": "adjective",
+      "meaning": "modest; not trying to seem important",
+      "sentence": "The chef's unpretentious cooking relied on a few fresh ingredients.",
+      "sources": [
+        "cb"
+      ],
+      "listSaid": "Honest, open"
+    },
+    {
+      "word": "untenable",
+      "pos": "adjective",
+      "meaning": "impossible to defend or maintain",
+      "sentence": "Once the new fossils were dated, the old theory became untenable.",
+      "sources": [
+        "reported"
+      ]
+    },
+    {
+      "word": "unwieldy",
+      "pos": "adjective",
+      "meaning": "hard to carry or manage because of size",
+      "sentence": "The tuba was so unwieldy that two people had to lift it.",
+      "sources": [
+        "reported"
+      ]
+    },
+    {
+      "word": "upend",
+      "pos": "verb",
+      "meaning": "to turn over; to change completely",
+      "sentence": "The discovery of older tools upended the accepted story of the first settlers.",
+      "sources": [
+        "reported"
+      ],
+      "forms": [
+        "upended"
+      ]
+    },
+    {
+      "word": "vague",
+      "pos": "adjective",
+      "meaning": "unclear; not specific",
+      "sentence": "The instructions were too vague for volunteers to follow consistently.",
+      "sources": [
+        "cb"
+      ]
+    },
+    {
+      "word": "valorize",
+      "pos": "verb",
+      "meaning": "to give great worth or honor to",
+      "sentence": "The film valorizes the pilots and says little about the mechanics.",
+      "sources": [
+        "reported"
+      ],
+      "forms": [
+        "valorizes"
+      ]
+    },
+    {
+      "word": "verisimilitude",
+      "pos": "noun",
+      "meaning": "the appearance of being true or real",
+      "sentence": "Period details give the novel a strong sense of verisimilitude.",
+      "sources": [
+        "cb",
+        "reported"
+      ],
+      "listSaid": "Accuracy"
+    },
+    {
+      "word": "veritable",
+      "pos": "adjective",
+      "meaning": "truly deserving the name (an intensifier)",
+      "sentence": "After the rains, the dry valley became a veritable garden.",
+      "sources": [
+        "cb"
+      ]
+    },
+    {
+      "word": "vestigial",
+      "pos": "adjective",
+      "meaning": "remaining, but small and no longer useful",
+      "sentence": "The cave fish has vestigial eyes that can no longer see.",
+      "sources": [
+        "reported"
+      ]
+    },
+    {
+      "word": "vindicate",
+      "pos": "verb",
+      "meaning": "to clear of blame; to prove right",
+      "sentence": "New evidence vindicated the clerk, who had been wrongly fired.",
+      "sources": [
+        "reported"
+      ],
+      "forms": [
+        "vindicated"
+      ]
+    },
+    {
+      "word": "vindictive",
+      "pos": "adjective",
+      "meaning": "wanting revenge",
+      "sentence": "The vindictive king never forgot an insult and punished even small ones.",
+      "sources": [
+        "reported"
+      ]
+    },
+    {
+      "word": "visceral",
+      "pos": "adjective",
+      "meaning": "felt deeply, not reasoned out",
+      "sentence": "The crowd's reaction was visceral: people gasped and grabbed their neighbors' hands.",
+      "sources": [
+        "reported"
+      ]
+    },
+    {
+      "word": "visionary",
+      "pos": "adjective",
+      "meaning": "full of imagination about the future",
+      "sentence": "The architect's visionary design included rooftop gardens decades before they were common.",
+      "sources": [
+        "reported"
+      ]
+    },
+    {
+      "word": "volatile",
+      "pos": "adjective",
+      "meaning": "likely to change suddenly",
+      "sentence": "Fruit prices are volatile, doubling one week and crashing the next.",
+      "sources": [
+        "reported"
+      ]
+    },
+    {
+      "word": "waive",
+      "pos": "verb",
+      "meaning": "to give up a right or set aside a rule",
+      "sentence": "The museum agreed to waive the entry fee for local students.",
+      "sources": [
+        "cb"
+      ],
+      "listSaid": "Prevent"
+    },
+    {
+      "word": "withhold",
+      "pos": "verb",
+      "meaning": "to refuse to give",
+      "sentence": "The bank may withhold payment until the work is finished.",
+      "sources": [
+        "reported"
+      ]
+    }
+  ]
+}
