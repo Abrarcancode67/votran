@@ -1027,6 +1027,7 @@
       hint: weak.length ? "Red ones are weak. Tap a word for its meaning." : "Tap a word for its meaning, or throw it around.",
     });
     const step = (cls, ic, title, text) => `<li><span class="tile tile-sm ${cls}">${ic ? icon(ic) : ""}thwart</span><h3>${title}</h3><p>${text}</p></li>`;
+    const ask = (q, a) => `<details><summary>${q}${icon("chevron-down")}</summary><p>${a}</p></details>`;
     view.innerHTML = `${top}
       <section class="wrap band" aria-labelledby="all">
         <div class="all">
@@ -1057,6 +1058,15 @@
           ${step("is-ok", "check", "Get it right twice in a row", "Now it’s known. You can still revise it any time before the test.")}
         </ol>
         <div class="cta">${startBtn("Start with 5 words")}</div>
+      </section>
+      <section class="wrap band" aria-labelledby="ask">
+        <h2 id="ask">Questions</h2>
+        <div class="ask">
+          ${ask("What is Votran?", `Votran is a free website for practising Digital SAT vocabulary. You learn ${words.length} words by using them in sentences and playing four quick games: Swipe, Fill, Match and Build. There’s no sign-up.`)}
+          ${ask("Where do the words come from?", `${words.filter(isHot).length} of the ${words.length} words are marked High-voltage, which means students reported seeing them on past SATs. The rest are core words from practice lists. The example sentences are written for Votran.`)}
+          ${ask("Does it work on a phone?", "Yes. Every game works by dragging or tapping on a phone, and with the keyboard on a laptop.")}
+          ${ask("Does it remember my progress?", "Yes, in the browser you use. Words you miss are marked weak and come back until you get them right twice in a row. Progress doesn’t move between devices.")}
+        </div>
       </section>` : ""}
       <p class="wrap foot">Your progress is saved in this browser.</p>`;
     paintBar();
@@ -1362,6 +1372,7 @@
   /* ================= routing and events ================= */
   function route() {
     if (!words.length) return;
+    document.documentElement.classList.remove("wait");
     const [a, b] = location.hash.replace(/^#\/?/, "").split("/").filter(Boolean);
     window.scrollTo(0, 0);
     if (a !== undefined && MODES[a]) return play(a);
@@ -1398,7 +1409,7 @@
     if (t.closest("input")) return;
     const k = e.key.toLowerCase();
     // Enter and Space on a focused control already do what the control does.
-    if ((k === "enter" || k === " ") && t.closest("a, button")) return;
+    if ((k === "enter" || k === " ") && t.closest("a, button, summary")) return;
     if (e.repeat && k !== "backspace") return;
     if (screen.key && screen.key(k, e)) return e.preventDefault();
     if (k === "escape") { location.hash = "#/"; return; }
@@ -1420,6 +1431,7 @@
     route();
   }).catch((err) => {
     console.error(err);
+    document.documentElement.classList.remove("wait");
     view.innerHTML = `<div class="wrap"><p class="msg is-bad">${icon("circle-x")}<span>The words couldn't load. Check your connection, then reload the page.</span></p></div>`;
     icons();
   });

@@ -122,6 +122,8 @@ A real front door. In five seconds a new student must know what this is, why it 
 3. **Pick a game:** four solid blocks in the mode colours, each with a small picture of the game that plays on hover or focus.
 4. **How a word sticks** (first visit only): three steps, shown with the same tile in its new, weak and known states. Then the start button again.
 
+5. **Questions** (first visit only): four short questions that open one at a time, closed at first so the page stays light. Plain facts only: what Votran is and that it's free, where the words come from, phones, and saved progress.
+
 The header stays in view while the start screen scrolls, so Words is always reachable (not on mobile once the tabs take a second row).
 
 *First visit:* the header holds only the name and Words. *Returning students* get "Welcome back", a bar of known and weak words, "Keep going", and a button for their weak words if they have any; the tiles are words from their own list; the full tabs are in the header.
@@ -158,6 +160,7 @@ Five words on navy, one at a time, nothing else on screen except five pips and "
 - **Tab icon:** `assets/icon.png`, 192px square: the wordmark's V (Condensed 700, white) on `--navy`. It is only for browser tabs, home screens and search results; the page itself uses the wordmark, never the icon.
 - `robots.txt` and `sitemap.xml` sit next to `index.html`, because search engines only look for them there. If the web address changes, change it in both files and in the head of `index.html`.
 - `google6297a380379189a3.html` proves to Google who owns the site. Keep it next to `index.html`, unchanged; without it the site can lose its verified status.
+- **The first-visit start screen is also written into `index.html`**, because AI crawlers don't run code and would see an empty page. It must be the same text that `app.js` draws. After changing the start screen or the number of words, run `node tools/prerender.mjs`.
 - Nothing hidden and no keyword lists: search engines get the same page as students.
 
 ## Copy

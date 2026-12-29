@@ -310,6 +310,15 @@ kbd { font: 500 var(--t-xs)/1 var(--mono); min-width: 20px; padding: 3px 5px; te
 .steps .tile { pointer-events: none; margin-bottom: var(--s-4); min-height: 48px; font-size: var(--t-lg); }
 .steps h3 { margin: 0 0 var(--s-1); font: 700 var(--t-lg)/1.25 var(--display); }
 .steps p { max-width: 34ch; }
+.ask { max-width: 720px; border-top: 1px solid var(--line-strong); }
+.ask details { border-bottom: 1px solid var(--line-strong); }
+.ask summary { display: flex; align-items: center; justify-content: space-between; gap: var(--s-4); min-height: 56px; font: 600 var(--t-lg)/1.25 var(--display); cursor: pointer; list-style: none; }
+.ask summary::-webkit-details-marker { display: none; }
+.ask summary svg { flex: none; color: var(--muted); transition: transform 120ms; }
+.ask [open] summary svg { transform: rotate(180deg); }
+.ask p { max-width: 62ch; padding-bottom: var(--s-5); }
+/* A returning student or a deep link never sees the first-visit start screen flash by. */
+.wait #view > * { visibility: hidden; }
 .foot { padding-block: var(--s-7) var(--s-6); font-size: var(--t-sm); color: var(--muted); }
 .foot a { color: var(--accent); }
 
