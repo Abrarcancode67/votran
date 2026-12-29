@@ -156,8 +156,9 @@ Five words on navy, one at a time, nothing else on screen except five pips and "
 
 ## Being found (search engines, tab, shared links)
 
-- **Page title:** "Votran: SAT vocab practice you can play with". Always name and subject together, because "Votran" alone is also a bus service in Florida.
+- **Page title:** "Votran: free Digital SAT vocabulary practice". Always name and subject together, because "Votran" alone is also a bus service in Florida.
 - **Tab icon:** `assets/icon.png`, 192px square: the wordmark's V (Condensed 700, white) on `--navy`. It is only for browser tabs, home screens and search results; the page itself uses the wordmark, never the icon.
+- **Share picture:** `assets/share.png`, 1200x630, shown when the link is posted in chats and social apps. Navy, the wordmark, the home headline, the address and four loose word tiles; nothing else, and no word count, so it doesn't go out of date. Text stays readable at 300px wide. Redraw it with `node tools/share.mjs`.
 - `robots.txt` and `sitemap.xml` sit next to `index.html`, because search engines only look for them there. If the web address changes, change it in both files and in the head of `index.html`.
 - `google6297a380379189a3.html` proves to Google who owns the site. Keep it next to `index.html`, unchanged; without it the site can lose its verified status.
 - **The first-visit start screen is also written into `index.html`**, because AI crawlers don't run code and would see an empty page. It must be the same text that `app.js` draws. After changing the start screen or the number of words, run `node tools/prerender.mjs`.

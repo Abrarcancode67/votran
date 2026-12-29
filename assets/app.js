@@ -1010,7 +1010,7 @@
 
   function showHome() {
     mode = null;
-    document.title = "Votran: SAT vocab practice you can play with";
+    document.title = "Votran: free Digital SAT vocabulary practice";
     const first = isNew();
     const known = words.filter((w) => status(w) === "known"), weak = words.filter((w) => status(w) === "weak");
     const top = first ? hero({
