@@ -164,6 +164,13 @@ Five words on navy, one at a time, nothing else on screen except five pips and "
 - **The first-visit start screen is also written into `index.html`**, because AI crawlers don't run code and would see an empty page. It must be the same text that `app.js` draws. After changing the start screen or the number of words, run `node tools/prerender.mjs`.
 - Nothing hidden and no keyword lists: search engines get the same page as students.
 
+## Counting visits
+
+- Vercel counts visits without cookies. Google Analytics (`G-S9XN6LDT74`) also counts them, with cookies, so visitors get a say. It is the only thing loaded from an outside site, and only on votran.vercel.app.
+- **Where the law asks for a yes first** (Europe, or when the time zone is unknown), nothing loads from Google until the student presses "Allow". The question is a small strip at the bottom of the start screen only, never over a game: one sentence and two equal buttons, "No thanks" and "Allow". No dimmed page, and the site works the same either way.
+- **Everywhere else** it is on, and the foot of the start screen says so, with a button to turn it off. A browser that sends "do not sell or share" (Global Privacy Control) counts as off.
+- Advertising features stay off. The choice is kept in localStorage under `votran:count`, never inside `votran:v1`.
+
 ## Copy
 
 Sentence case, plain verbs, second person, no exclamation marks. Feedback says what's true and what to do next. No urgency, guilt or hype.

@@ -320,7 +320,17 @@ kbd { font: 500 var(--t-xs)/1 var(--mono); min-width: 20px; padding: 3px 5px; te
 /* A returning student or a deep link never sees the first-visit start screen flash by. */
 .wait #view > * { visibility: hidden; }
 .foot { padding-block: var(--s-7) var(--s-6); font-size: var(--t-sm); color: var(--muted); }
-.foot a { color: var(--accent); }
+.foot p { max-width: 62ch; }
+.foot-acts { display: flex; flex-wrap: wrap; gap: 0 var(--s-5); margin-top: var(--s-2); }
+.foot .link { min-height: 44px; padding: 0; font-size: var(--t-sm); text-decoration: none; }
+.foot .link:hover { text-decoration: underline; }
+/* The question about counting visits: start screen only, never over a game. */
+.strip { position: fixed; z-index: 15; inset: auto var(--s-4) var(--s-4) auto; display: flex; align-items: center; gap: var(--s-4); max-width: 560px; padding: var(--s-4); color: var(--ink); background: var(--surface); border: 1px solid var(--line-strong); border-radius: var(--radius); box-shadow: var(--shadow-2); }
+.strip div { display: flex; gap: var(--s-2); }
+.strip .btn { min-height: 44px; }
+body:not(.home) .strip { display: none; }
+body:has(.strip) .foot { padding-bottom: calc(138px + var(--s-6)); }
+@media (max-width: 640px) { .strip { left: var(--s-4); flex-direction: column; align-items: stretch; gap: var(--s-3); } .strip .btn { flex: 1; } }
 
 /* ---------- loose tiles ---------- */
 .tile-loose { position: absolute; left: 0; top: 0; min-height: 68px; padding: var(--s-3) var(--s-5); font-size: var(--t-xl); white-space: nowrap; cursor: grab; will-change: transform; transition: background-color 120ms, border-color 120ms, translate 80ms, box-shadow 80ms, opacity 160ms; }

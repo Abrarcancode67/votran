@@ -23,9 +23,9 @@
 <link rel="preload" href="assets/fonts/ibm-plex-sans-condensed-600.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="assets/fonts/ibm-plex-sans-condensed-700.woff2" as="font" type="font/woff2" crossorigin>
 <script>try { if (location.hash.length > 2 || Object.keys(JSON.parse(localStorage.getItem("votran:v1")).words).length) document.documentElement.className = "wait"; } catch (e) { /* first visit */ }</script>
-<link rel="stylesheet" href="assets/votran.css?v=62">
+<link rel="stylesheet" href="assets/votran.css?v=63">
 <script src="assets/vendor/lucide-0.460.0.min.js" defer></script>
-<script src="assets/app.js?v=62" defer></script>
+<script src="assets/app.js?v=63" defer></script>
 <script src="/_vercel/insights/script.js" defer></script>
 </head>
 <body class="home is-first">
@@ -103,7 +103,7 @@
 <details><summary>Does it remember my progress?<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" data-lucide="chevron-down" aria-hidden="true" class="lucide lucide-chevron-down"><path d="m6 9 6 6 6-6"></path></svg></summary><p>Yes, in the browser you use. Words you miss are marked weak and come back until you get them right twice in a row. Progress doesn’t move between devices.</p></details>
 </div>
 </section>
-<p class="wrap foot">Your progress is saved in this browser.</p>
+<div class="wrap foot"><p>Your progress is saved in this browser. <span id="count-note">Votran counts your visits with Google Analytics, which uses cookies.</span></p><p class="foot-acts"><button type="button" class="link" id="count" data-count="0">Turn off visit counting</button><a class="link" href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener">How Google uses this data</a></p></div>
 <!-- end --></main>
 <p class="visually-hidden" id="say" aria-live="polite"></p>
 <noscript><p class="wrap">Votran needs JavaScript to run. Turn it on, then reload the page.</p></noscript>

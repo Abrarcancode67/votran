@@ -70,6 +70,37 @@
     return "";
   }
 
+  /* ================= counting visits =================
+     Google Analytics loads only on the live site, and only once the visitor may be counted. */
+  const GA = "G-S9XN6LDT74", COUNT = "votran:count";
+  const LIVE = location.hostname === "votran.vercel.app" && !navigator.webdriver;
+  let zone = "", counting = null;   // true, false, or null = not asked yet
+  try { zone = Intl.DateTimeFormat().resolvedOptions().timeZone || ""; } catch (e) { /* unknown: ask */ }
+  const mustAsk = !/^(America|Asia|Africa|Australia|Pacific|Indian|Antarctica)\//.test(zone) || /Nicosia|Famagusta|Ceuta|Reunion|Mayotte|Martinique|Guadeloupe|Cayenne/.test(zone);
+  try { counting = { 1: true, 0: false }[localStorage.getItem(COUNT)] ?? null; } catch (e) { /* not kept */ }
+  if (counting === null) counting = navigator.globalPrivacyControl ? false : mustAsk ? null : true;
+  let tagLoaded = false;
+  function applyCount() {
+    window[`ga-disable-${GA}`] = counting !== true;
+    if (counting === false) document.cookie.split("; ").map((c) => c.split("=")[0]).filter((n) => n.startsWith("_ga")).forEach((n) => { document.cookie = `${n}=; path=/; max-age=0`; document.cookie = `${n}=; path=/; domain=${location.hostname}; max-age=0`; });
+    if (counting && LIVE && !tagLoaded) {
+      tagLoaded = true;
+      window.dataLayer = window.dataLayer || [];
+      const gtag = function () { window.dataLayer.push(arguments); };
+      gtag("consent", "default", { analytics_storage: "granted", ad_storage: "denied", ad_user_data: "denied", ad_personalization: "denied" });
+      gtag("js", new Date());
+      gtag("config", GA, { allow_google_signals: false, allow_ad_personalization_signals: false });
+      document.head.append(Object.assign(document.createElement("script"), { async: true, src: `https://www.googletagmanager.com/gtag/js?id=${GA}` }));
+    }
+  }
+  function paintCount() {
+    const b = $("#count");
+    if (b) { b.dataset.count = counting ? "0" : "1"; b.textContent = counting ? "Turn off visit counting" : "Turn on visit counting"; $("#count-note").textContent = counting ? "Votran counts your visits with Google Analytics, which uses cookies." : "Google Analytics is off, so it isn’t counting your visits."; }
+    const strip = $(".strip");
+    if (counting !== null) { if (strip) strip.remove(); return; }
+    if (!strip) document.body.insertAdjacentHTML("beforeend", `<section class="strip" aria-label="Counting visits"><p>May Votran use Google Analytics cookies to count visits?</p><div><button type="button" class="btn" data-count="0">No thanks</button><button type="button" class="btn" data-count="1">Allow</button></div></section>`);
+  }
+
   /* ================= sound and voice ================= */
   let soundOn = false, audio = null;
   try { soundOn = localStorage.getItem("votran:sound") === "1"; } catch (e) { /* stays off */ }
@@ -1068,7 +1099,7 @@
           ${ask("Does it remember my progress?", "Yes, in the browser you use. Words you miss are marked weak and come back until you get them right twice in a row. Progress doesn’t move between devices.")}
         </div>
       </section>` : ""}
-      <p class="wrap foot">Your progress is saved in this browser.</p>`;
+      <div class="wrap foot"><p>Your progress is saved in this browser. <span id="count-note">Votran counts your visits with Google Analytics, which uses cookies.</span></p><p class="foot-acts"><button type="button" class="link" id="count" data-count="0">Turn off visit counting</button><a class="link" href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener">How Google uses this data</a></p></div>`;
     paintBar();
     const rest = shuffle([...words.filter((w) => status(w) === "new" && w.word.length < 12), ...known]);
     toys($("#toys"), first ? named(SHOWCASE) : [...shuffle(weak).slice(0, 3), ...rest].filter((w) => !isPair(w)).slice(0, 6), first ? null : (w) => (status(w) === "weak" ? "is-miss" : ""));
@@ -1388,11 +1419,20 @@
     if (a === "weak") { pool = "weak"; return location.replace("#/swipe"); }
     if (a) return location.replace("#/");
     showHome();
+    paintCount();
   }
 
   document.addEventListener("click", (e) => {
     const b = e.target.closest("button");
     if (!b) return;
+    if (b.dataset.count) {
+      const inStrip = b.closest(".strip");
+      counting = b.dataset.count === "1";
+      try { localStorage.setItem(COUNT, counting ? "1" : "0"); } catch (err) { /* asks again next time */ }
+      applyCount(); paintCount();
+      if (inStrip) view.focus({ preventScroll: true });
+      return say(counting ? "Visit counting is on." : "Visit counting is off.");
+    }
     if (b.dataset.hear) return speak(byKey[b.dataset.hear]);
     if (b.id === "sound") {
       soundOn = !soundOn;
@@ -1429,6 +1469,7 @@
     sim.groups.forEach((g) => g.forEach((x) => { const s = similar[x] || (similar[x] = new Set()); g.forEach((y) => { if (y !== x) s.add(y); }); }));
     load();
     route();
+    applyCount();
   }).catch((err) => {
     console.error(err);
     document.documentElement.classList.remove("wait");
